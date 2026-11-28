@@ -1,174 +1,50 @@
 {
   "updated": "الأحد 29 نوفمبر، 1:20 ص",
   "stats": [
-    {
-      "label": "متابعين",
-      "value": "1,302",
-      "note": "يوتيوب 1,302 · تيك توك 0 · فيسبوك لسه"
-    },
-    {
-      "label": "مشاهدات",
-      "value": "2,814",
-      "note": "شيفو 2,650 + مؤمن 164"
-    },
-    {
-      "label": "فيديوهات",
-      "value": "11",
-      "note": "شيفو 5 · فكرة 3 · مؤمن 3"
-    },
-    {
-      "label": "لايكات",
-      "value": "لسه",
-      "note": "محتاجة حساب الاستوديو",
-      "empty": true
-    }
+    { "label": "متابعين", "value": "1,303", "note": "يوتيوب 1,303 · تيك توك 0 · فيسبوك لسه" },
+    { "label": "مشاهدات", "value": "26,664", "note": "شيفو 3,362 + فكرة 2,866 + مؤمن 20.4K" },
+    { "label": "فيديوهات", "value": "15", "note": "شيفو 7 · فكرة 5 · مؤمن 3" },
+    { "label": "لايكات", "value": "لسه", "note": "محتاجة حساب الاستوديو", "empty": true }
   ],
   "channels": [
     {
       "name": "SheFoÕ · شيفو",
       "tag": "حكايات غريبة وكورة",
       "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@She_foO",
-          "followers": "9",
-          "views": "2,650",
-          "videos": "5"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@she_foo_",
-          "followers": "0",
-          "likes": "0"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
+        { "name": "يوتيوب", "handle": "@She_foO", "followers": "10", "views": "3,362", "videos": "7" },
+        { "name": "تيك توك", "handle": "@she_foo_", "followers": "0", "likes": "0" },
+        { "name": "فيسبوك", "pending": true }
       ]
     },
     {
       "name": "فكرة في دقيقة",
       "tag": "معلومة في دقيقة",
       "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@minuteidea1",
-          "followers": "3",
-          "videos": "3"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@minuteidea.1",
-          "followers": "0",
-          "likes": "0"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
+        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "views": "2,866", "videos": "5" },
+        { "name": "تيك توك", "handle": "@minuteidea.1", "followers": "0", "likes": "0" },
+        { "name": "فيسبوك", "pending": true }
       ]
     },
     {
       "name": "مؤمن | Mo'men",
-      "tag": "محتوى إسلامي يومي",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@Mo2MeN.Tv1",
-          "followers": "1.29K",
-          "views": "164",
-          "videos": "3"
-        }
-      ]
+      "tag": "محتوى إسلامي",
+      "platforms": [{ "name": "يوتيوب", "handle": "@Mo2MeN.Tv1", "followers": "1.29K", "views": "20.4K", "videos": "3" }]
     }
   ],
-  "videosDate": "مجدول النهارده السبت 28 نوفمبر",
+  "videosDate": "آخر فيديوهات نزلت — السبت 28 نوفمبر",
   "videos": [
-    {
-      "time": "1:00 م",
-      "title": "الراجل اللي اتضرب بالبرق 7 مرات",
-      "channel": "SheFoÕ · شيفو",
-      "status": "مجدول",
-      "url": "https://youtube.com/shorts/PleUhl7aMXI"
-    },
-    {
-      "time": "3:00 م",
-      "title": "قاعدة الدقيقتين",
-      "channel": "فكرة في دقيقة",
-      "status": "مجدول",
-      "url": "https://youtube.com/shorts/HRia97HJbEQ"
-    },
-    {
-      "time": "6:00 م",
-      "title": "كارثة خزان المولاس",
-      "channel": "SheFoÕ · شيفو",
-      "status": "مجدول",
-      "url": "https://youtube.com/shorts/QBoUfLdWERA"
-    },
-    {
-      "time": "7:00 م",
-      "title": "وضع الطيران قبل النوم",
-      "channel": "فكرة في دقيقة",
-      "status": "مجدول",
-      "url": "https://youtube.com/shorts/kOxlFEvk_g8"
-    }
+    { "time": "1:00 م", "title": "الراجل اللي اتضرب بالبرق 7 مرات", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/PleUhl7aMXI" },
+    { "time": "3:00 م", "title": "قاعدة الدقيقتين", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/HRia97HJbEQ" },
+    { "time": "6:00 م", "title": "طوفان المولاس في بوسطن 1919", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/QBoUfLdWERA" },
+    { "time": "7:00 م", "title": "وضع الطيران قبل النوم", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/kOxlFEvk_g8" }
   ],
   "top": [
-    {
-      "title": "أفضل عبادة تستقبل بها ليلة القدر ٢٧ رمضان",
-      "channel": "مؤمن",
-      "views": "10K",
-      "value": 10000
-    },
-    {
-      "title": "عاقبهم بالتخلي وستندهش بالنتيجة",
-      "channel": "مؤمن",
-      "views": "9.8K",
-      "value": 9800
-    },
-    {
-      "title": "القطة بتخرخر إزاي؟",
-      "channel": "شيفو",
-      "views": "1.4K",
-      "value": 1400
-    },
-    {
-      "title": "طاعون الرقص 1518",
-      "channel": "شيفو",
-      "views": "1.2K",
-      "value": 1200
-    },
-    {
-      "title": "ليه بتنسى إنت داخل الأوضة ليه؟",
-      "channel": "فكرة",
-      "views": "1.2K",
-      "value": 1200
-    },
-    {
-      "title": "مكان واحد للحاجة",
-      "channel": "فكرة",
-      "views": "902",
-      "value": 902
-    },
-    {
-      "title": "الجيش اللي خسر حرب ضد طيور",
-      "channel": "شيفو",
-      "views": "582",
-      "value": 582
-    },
-    {
-      "title": "مشاهد تحبس الأنفاس | يوم القيامة",
-      "channel": "مؤمن",
-      "views": "166",
-      "value": 166
-    },
-    {
-      "title": "باع برج إيفل مرتين",
-      "channel": "شيفو",
-      "views": "68",
-      "value": 68
-    }
+    { "title": "أفضل عبادة تستقبل بها ليلة القدر ٢٧ رمضان", "channel": "مؤمن", "views": "10,376", "value": 10376 },
+    { "title": "عاقبهم بالتخلي وستندهش بالنتيجة", "channel": "مؤمن", "views": "9,895", "value": 9895 },
+    { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1,461", "value": 1461 },
+    { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1,255", "value": 1255 },
+    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1,227", "value": 1227 },
+    { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "1,015", "value": 1015 }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
