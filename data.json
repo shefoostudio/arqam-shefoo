@@ -1,8 +1,8 @@
 {
-  "updated": "السبت 28 نوفمبر، 4:00 ص",
+  "updated": "السبت 28 نوفمبر، 4:42 ص",
   "stats": [
     { "label": "متابعين", "value": "2,732", "note": "يوتيوب 2,732 · تيك توك 0 · فيسبوك لسه" },
-    { "label": "مشاهدات", "value": "3,965", "note": "شيفو 2,650 + منهاج 1,315" },
+    { "label": "مشاهدات", "value": "6,805", "note": "شيفو 3,333 + فكرة 2,157 + منهاج 1,315" },
     { "label": "فيديوهات", "value": "24", "note": "شيفو 5 · فكرة 3 · منهاج 16" },
     { "label": "لايكات", "value": "لسه", "note": "محتاجة حساب الاستوديو", "empty": true }
   ],
@@ -11,7 +11,7 @@
       "name": "SheFoÕ · شيفو",
       "tag": "حكايات غريبة وكورة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@She_foO", "followers": "9", "views": "2,650", "videos": "5" },
+        { "name": "يوتيوب", "handle": "@She_foO", "followers": "9", "views": "3,333", "videos": "5" },
         { "name": "تيك توك", "handle": "@she_foo_", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -20,7 +20,7 @@
       "name": "فكرة في دقيقة",
       "tag": "معلومة في دقيقة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "videos": "3" },
+        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "views": "2,157", "videos": "3" },
         { "name": "تيك توك", "handle": "@minuteidea.1", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -42,12 +42,12 @@
     { "time": "7:00 م", "title": "وضع الطيران قبل النوم", "channel": "فكرة في دقيقة", "status": "مجدول", "url": "https://youtube.com/shorts/kOxlFEvk_g8" }
   ],
   "top": [
-    { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1.4K", "value": 1400 },
-    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1.2K", "value": 1200 },
-    { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1.2K", "value": 1200 },
+    { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1,457", "value": 1457 },
+    { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1,255", "value": 1255 },
+    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1,220", "value": 1220 },
     { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "902", "value": 902 },
-    { "title": "الجيش اللي خسر حرب ضد طيور", "channel": "شيفو", "views": "582", "value": 582 },
-    { "title": "باع برج إيفل مرتين", "channel": "شيفو", "views": "68", "value": 68 }
+    { "title": "الجيش اللي خسر حرب ضد طيور", "channel": "شيفو", "views": "586", "value": 586 },
+    { "title": "بعد الفجر مباشرة… قل هذه الكلمة", "channel": "منهاج", "views": "231", "value": 231 }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
