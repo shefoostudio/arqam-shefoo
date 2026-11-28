@@ -1,0 +1,53 @@
+{
+  "updated": "السبت 28 نوفمبر، 4:00 ص",
+  "stats": [
+    { "label": "متابعين", "value": "2,732", "note": "يوتيوب 2,732 · تيك توك 0 · فيسبوك لسه" },
+    { "label": "مشاهدات", "value": "3,965", "note": "شيفو 2,650 + منهاج 1,315" },
+    { "label": "فيديوهات", "value": "24", "note": "شيفو 5 · فكرة 3 · منهاج 16" },
+    { "label": "لايكات", "value": "لسه", "note": "محتاجة حساب الاستوديو", "empty": true }
+  ],
+  "channels": [
+    {
+      "name": "SheFoÕ · شيفو",
+      "tag": "حكايات غريبة وكورة",
+      "platforms": [
+        { "name": "يوتيوب", "handle": "@She_foO", "followers": "9", "views": "2,650", "videos": "5" },
+        { "name": "تيك توك", "handle": "@she_foo_", "followers": "0", "likes": "0" },
+        { "name": "فيسبوك", "pending": true }
+      ]
+    },
+    {
+      "name": "فكرة في دقيقة",
+      "tag": "معلومة في دقيقة",
+      "platforms": [
+        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "videos": "3" },
+        { "name": "تيك توك", "handle": "@minuteidea.1", "followers": "0", "likes": "0" },
+        { "name": "فيسبوك", "pending": true }
+      ]
+    },
+    {
+      "name": "منهاج المسلم",
+      "tag": "الشيخ النابلسي",
+      "platforms": [
+        { "name": "يوتيوب", "handle": "@MinhajjAl-Muslim", "followers": "2.72K", "views": "1,315", "videos": "16" }
+      ]
+    }
+  ],
+  "videosDate": "مجدول النهارده السبت 28 نوفمبر",
+  "videos": [
+    { "time": "12:00 م", "title": "فضل الصدقة وآداب الإنفاق", "channel": "منهاج المسلم", "status": "مجدول", "url": "https://youtube.com/shorts/d1rKrudGTrY" },
+    { "time": "1:00 م", "title": "الراجل اللي اتضرب بالبرق 7 مرات", "channel": "SheFoÕ · شيفو", "status": "مجدول", "url": "https://youtube.com/shorts/PleUhl7aMXI" },
+    { "time": "3:00 م", "title": "قاعدة الدقيقتين", "channel": "فكرة في دقيقة", "status": "مجدول", "url": "https://youtube.com/shorts/HRia97HJbEQ" },
+    { "time": "6:00 م", "title": "كارثة خزان المولاس", "channel": "SheFoÕ · شيفو", "status": "مجدول", "url": "https://youtube.com/shorts/QBoUfLdWERA" },
+    { "time": "7:00 م", "title": "وضع الطيران قبل النوم", "channel": "فكرة في دقيقة", "status": "مجدول", "url": "https://youtube.com/shorts/kOxlFEvk_g8" }
+  ],
+  "top": [
+    { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1.4K", "value": 1400 },
+    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1.2K", "value": 1200 },
+    { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1.2K", "value": 1200 },
+    { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "902", "value": 902 },
+    { "title": "الجيش اللي خسر حرب ضد طيور", "channel": "شيفو", "views": "582", "value": 582 },
+    { "title": "باع برج إيفل مرتين", "channel": "شيفو", "views": "68", "value": 68 }
+  ],
+  "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
+}
