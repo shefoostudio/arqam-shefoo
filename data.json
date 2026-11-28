@@ -1,5 +1,5 @@
 {
-  "updated": "السبت 28 نوفمبر، 4:42 ص",
+  "updated": "السبت 28 نوفمبر، 5:31 ص",
   "stats": [
     { "label": "متابعين", "value": "2,732", "note": "يوتيوب 2,732 · تيك توك 0 · فيسبوك لسه" },
     { "label": "مشاهدات", "value": "6,805", "note": "شيفو 3,333 + فكرة 2,157 + منهاج 1,315" },
@@ -33,14 +33,8 @@
       ]
     }
   ],
-  "videosDate": "مجدول النهارده السبت 28 نوفمبر",
-  "videos": [
-    { "time": "12:00 م", "title": "فضل الصدقة وآداب الإنفاق", "channel": "منهاج المسلم", "status": "مجدول", "url": "https://youtube.com/shorts/d1rKrudGTrY" },
-    { "time": "1:00 م", "title": "الراجل اللي اتضرب بالبرق 7 مرات", "channel": "SheFoÕ · شيفو", "status": "مجدول", "url": "https://youtube.com/shorts/PleUhl7aMXI" },
-    { "time": "3:00 م", "title": "قاعدة الدقيقتين", "channel": "فكرة في دقيقة", "status": "مجدول", "url": "https://youtube.com/shorts/HRia97HJbEQ" },
-    { "time": "6:00 م", "title": "كارثة خزان المولاس", "channel": "SheFoÕ · شيفو", "status": "مجدول", "url": "https://youtube.com/shorts/QBoUfLdWERA" },
-    { "time": "7:00 م", "title": "وضع الطيران قبل النوم", "channel": "فكرة في دقيقة", "status": "مجدول", "url": "https://youtube.com/shorts/kOxlFEvk_g8" }
-  ],
+  "videosDate": "",
+  "videos": [],
   "top": [
     { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1,457", "value": 1457 },
     { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1,255", "value": 1255 },
