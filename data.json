@@ -1,9 +1,9 @@
 {
-  "updated": "السبت 28 نوفمبر، 5:31 ص",
+  "updated": "السبت 28 نوفمبر، 12:28 م",
   "stats": [
     { "label": "متابعين", "value": "2,732", "note": "يوتيوب 2,732 · تيك توك 0 · فيسبوك لسه" },
-    { "label": "مشاهدات", "value": "6,805", "note": "شيفو 3,333 + فكرة 2,157 + منهاج 1,315" },
-    { "label": "فيديوهات", "value": "24", "note": "شيفو 5 · فكرة 3 · منهاج 16" },
+    { "label": "مشاهدات", "value": "7,452", "note": "شيفو 3,351 + فكرة 2,757 + منهاج 1,344" },
+    { "label": "فيديوهات", "value": "26", "note": "شيفو 5 · فكرة 3 · منهاج 18" },
     { "label": "لايكات", "value": "لسه", "note": "محتاجة حساب الاستوديو", "empty": true }
   ],
   "channels": [
@@ -11,7 +11,7 @@
       "name": "SheFoÕ · شيفو",
       "tag": "حكايات غريبة وكورة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@She_foO", "followers": "9", "views": "3,333", "videos": "5" },
+        { "name": "يوتيوب", "handle": "@She_foO", "followers": "9", "views": "3,351", "videos": "5" },
         { "name": "تيك توك", "handle": "@she_foo_", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -20,7 +20,7 @@
       "name": "فكرة في دقيقة",
       "tag": "معلومة في دقيقة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "views": "2,157", "videos": "3" },
+        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "3", "views": "2,757", "videos": "3" },
         { "name": "تيك توك", "handle": "@minuteidea.1", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -29,19 +29,22 @@
       "name": "منهاج المسلم",
       "tag": "الشيخ النابلسي",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@MinhajjAl-Muslim", "followers": "2.72K", "views": "1,315", "videos": "16" }
+        { "name": "يوتيوب", "handle": "@MinhajjAl-Muslim", "followers": "2.72K", "views": "1,344", "videos": "18" }
       ]
     }
   ],
-  "videosDate": "",
-  "videos": [],
+  "videosDate": "اتنشر النهارده السبت 28 نوفمبر",
+  "videos": [
+    { "time": "10:00 ص", "title": "لا تحزن مهما اشتد عليك البلاء", "channel": "منهاج المسلم", "status": "منشور", "url": "https://youtube.com/shorts/IKvCrBuud-Y" },
+    { "time": "12:00 م", "title": "فضل الصدقة وآداب الإنفاق", "channel": "منهاج المسلم", "status": "منشور", "url": "https://youtube.com/shorts/d1rKrudGTrY" }
+  ],
   "top": [
     { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1,457", "value": 1457 },
     { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1,255", "value": 1255 },
     { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1,220", "value": 1220 },
-    { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "902", "value": 902 },
-    { "title": "الجيش اللي خسر حرب ضد طيور", "channel": "شيفو", "views": "586", "value": 586 },
-    { "title": "بعد الفجر مباشرة… قل هذه الكلمة", "channel": "منهاج", "views": "231", "value": 231 }
+    { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "972", "value": 972 },
+    { "title": "الجيش اللي خسر حرب ضد طيور", "channel": "شيفو", "views": "597", "value": 597 },
+    { "title": "الرسايل مرتين في اليوم", "channel": "فكرة", "views": "530", "value": 530 }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
