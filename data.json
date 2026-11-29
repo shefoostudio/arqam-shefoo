@@ -1,9 +1,9 @@
 {
-  "updated": "الأحد 29 نوفمبر، 12:30 م",
+  "updated": "الإثنين 30 نوفمبر، 12:30 ص",
   "stats": [
-    { "label": "متابعين", "value": "1,305", "note": "يوتيوب 1,305 · تيك توك 0 · فيسبوك لسه" },
-    { "label": "مشاهدات", "value": "27,565", "note": "شيفو 3,698 + فكرة 3,425 + مؤمن 20,442" },
-    { "label": "فيديوهات", "value": "15", "note": "شيفو 7 · فكرة 5 · مؤمن 3" },
+    { "label": "متابعين", "value": "1,308", "note": "يوتيوب 1,308 · تيك توك 0 · فيسبوك لسه" },
+    { "label": "مشاهدات", "value": "27,691", "note": "شيفو 3,701 + فكرة 3,540 + مؤمن 20,450" },
+    { "label": "فيديوهات", "value": "21", "note": "شيفو 9 · فكرة 7 · مؤمن 5" },
     { "label": "لايكات", "value": "لسه", "note": "محتاجة حساب الاستوديو", "empty": true }
   ],
   "channels": [
@@ -11,7 +11,7 @@
       "name": "SheFoÕ · شيفو",
       "tag": "حكايات غريبة وكورة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@She_foO", "followers": "10", "views": "3,698", "videos": "7" },
+        { "name": "يوتيوب", "handle": "@She_foO", "followers": "12", "views": "3,701", "videos": "9" },
         { "name": "تيك توك", "handle": "@she_foo_", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -20,7 +20,7 @@
       "name": "فكرة في دقيقة",
       "tag": "معلومة في دقيقة",
       "platforms": [
-        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "5", "views": "3,425", "videos": "5" },
+        { "name": "يوتيوب", "handle": "@minuteidea1", "followers": "6", "views": "3,540", "videos": "7" },
         { "name": "تيك توك", "handle": "@minuteidea.1", "followers": "0", "likes": "0" },
         { "name": "فيسبوك", "pending": true }
       ]
@@ -28,22 +28,23 @@
     {
       "name": "مؤمن | Mo'men",
       "tag": "محتوى إسلامي",
-      "platforms": [{ "name": "يوتيوب", "handle": "@Mo2MeN.Tv1", "followers": "1.29K", "views": "20,442", "videos": "3" }]
+      "platforms": [{ "name": "يوتيوب", "handle": "@Mo2MeN.Tv1", "followers": "1.29K", "views": "20,450", "videos": "5" }]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — السبت 28 نوفمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأحد 29 نوفمبر",
   "videos": [
-    { "time": "1:00 م", "title": "الراجل اللي اتضرب بالبرق 7 مرات", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/PleUhl7aMXI" },
-    { "time": "3:00 م", "title": "قاعدة الدقيقتين", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/HRia97HJbEQ" },
-    { "time": "6:00 م", "title": "طوفان المولاس في بوسطن 1919", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/QBoUfLdWERA" },
-    { "time": "7:00 م", "title": "وضع الطيران قبل النوم", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/kOxlFEvk_g8" }
+    { "time": "1:00 م", "title": "الرزق ليس أرقامًا", "channel": "مؤمن", "status": "منشور", "url": "https://youtube.com/shorts/ejwOUnqMf38" },
+    { "time": "6:32 م", "title": "قانون باركنسون", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/qYNRGghJWoQ" },
+    { "time": "6:32 م", "title": "دكتور عمل عملية لنفسه في القطب الجنوبي", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/WI9Q9bTc4Cc" },
+    { "time": "9:00 م", "title": "فيضان بيرة غرق حي كامل في لندن سنة 1814", "channel": "شيفو", "status": "منشور", "url": "https://youtube.com/shorts/EOjYW2_h4es" },
+    { "time": "9:00 م", "title": "قاعدة 20-20-20", "channel": "فكرة", "status": "منشور", "url": "https://youtube.com/shorts/6dkq5NjwpTs" }
   ],
   "top": [
     { "title": "أفضل عبادة تستقبل بها ليلة القدر ٢٧ رمضان", "channel": "مؤمن", "views": "10,377", "value": 10377 },
     { "title": "عاقبهم بالتخلي وستندهش بالنتيجة", "channel": "مؤمن", "views": "9,896", "value": 9896 },
     { "title": "القطة بتخرخر إزاي؟", "channel": "شيفو", "views": "1,461", "value": 1461 },
     { "title": "ليه بتنسى إنت داخل الأوضة ليه؟", "channel": "فكرة", "views": "1,255", "value": 1255 },
-    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1,229", "value": 1229 },
+    { "title": "طاعون الرقص 1518", "channel": "شيفو", "views": "1,233", "value": 1233 },
     { "title": "مكان واحد للحاجة", "channel": "فكرة", "views": "1,016", "value": 1016 }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
