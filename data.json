@@ -1,20 +1,20 @@
 {
-  "updated": "الثلاثاء 1 ديسمبر، 12:30 م",
+  "updated": "الأربعاء 2 ديسمبر، 12:30 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "1,315",
-      "note": "يوتيوب 1,315 · تيك توك 0 · فيسبوك لسه"
+      "value": "1,318",
+      "note": "يوتيوب 1,318 · تيك توك 0 · فيسبوك لسه"
     },
     {
       "label": "مشاهدات",
-      "value": "31,369",
-      "note": "شيفو 5,929 + فكرة 4,878 + مؤمن 20,562 (آخر قراءة)"
+      "value": "31,715",
+      "note": "شيفو 5,947 + فكرة 5,023 + مؤمن 20,745"
     },
     {
       "label": "فيديوهات",
-      "value": "28",
-      "note": "شيفو 11 · فكرة 9 · مؤمن 8"
+      "value": "31",
+      "note": "شيفو 12 · فكرة 10 · مؤمن 9"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "17",
-          "views": "5,929",
-          "videos": "11"
+          "followers": "19",
+          "views": "5,947",
+          "videos": "12"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "8",
-          "views": "4,878",
-          "videos": "9"
+          "followers": "9",
+          "views": "5,023",
+          "videos": "10"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@Mo2MeN.Tv1",
           "followers": "1.29K",
-          "views": "20,562",
-          "videos": "8"
+          "views": "20,745",
+          "videos": "9"
         }
       ]
     }
@@ -94,46 +94,32 @@
       "url": "https://youtube.com/shorts/A-kF-oC476c"
     },
     {
-      "time": "1:00 م",
-      "title": "الصلاة تمحو الذنوب",
+      "time": "6:00 م",
+      "title": "أغنى الناس",
       "channel": "مؤمن",
       "status": "منشور",
-      "url": "https://youtube.com/shorts/2sVuykcJvCc"
-    },
-    {
-      "time": "8:00 م",
-      "title": "ستعشق الصلاة بعد هذه المحاضرة",
-      "channel": "مؤمن",
-      "status": "منشور",
-      "url": "https://youtu.be/wkhyxO-6ySs"
+      "url": "https://youtube.com/shorts/pzzlmWdkorw"
     },
     {
       "time": "1:00 م",
-      "title": "الجندي اللي فضل يحارب 30 سنة",
+      "title": "الراجل اللي نجا من قنبلتين نوويتين",
       "channel": "شيفو",
       "status": "منشور",
-      "url": "https://youtube.com/shorts/ov9jPAcrKKo"
+      "url": "https://youtube.com/shorts/MN9oKF0tzFo"
     },
     {
       "time": "6:00 م",
-      "title": "وباء الرقص سنة 1518",
+      "title": "عاصفة شمسية كادت تحرق العالم سنة 1859",
       "channel": "شيفو",
       "status": "منشور",
-      "url": "https://youtube.com/shorts/y80jdv21eHQ"
-    },
-    {
-      "time": "3:00 م",
-      "title": "ليه الشغل الناقص بيزنّ في دماغك؟",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/xap9r9u3ay0"
+      "url": "https://youtube.com/shorts/9EF4Qp5sN_Y"
     },
     {
       "time": "7:00 م",
-      "title": "جرب طريقة الطماطم",
+      "title": "47% من يومك",
       "channel": "فكرة",
       "status": "منشور",
-      "url": "https://youtube.com/shorts/bYZOW1qGajk"
+      "url": "https://youtube.com/shorts/FxjyAKMC7mk"
     }
   ],
   "top": [
