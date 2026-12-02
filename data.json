@@ -1,164 +1,171 @@
 {
-  "updated": "الأربعاء 2 ديسمبر، 12:30 ص",
-  "stats": [
+ "updated": "الأربعاء 2 ديسمبر، 1:00 م",
+ "stats": [
+  {
+   "label": "متابعين",
+   "value": "1,319",
+   "note": "يوتيوب 1,318 · تيك توك 1 · فيسبوك لسه"
+  },
+  {
+   "label": "مشاهدات",
+   "value": "32,580",
+   "note": "شيفو 6,394 + فكرة 5,229 + مؤمن 20,957"
+  },
+  {
+   "label": "فيديوهات",
+   "value": "32",
+   "note": "شيفو 12 · فكرة 10 · مؤمن 10"
+  },
+  {
+   "label": "لايكات",
+   "value": "لسه",
+   "note": "محتاجة حساب الاستوديو",
+   "empty": true
+  }
+ ],
+ "channels": [
+  {
+   "name": "SheFoÕ · شيفو",
+   "tag": "حكايات غريبة وكورة",
+   "platforms": [
     {
-      "label": "متابعين",
-      "value": "1,318",
-      "note": "يوتيوب 1,318 · تيك توك 0 · فيسبوك لسه"
+     "name": "يوتيوب",
+     "handle": "@She_foO",
+     "followers": "19",
+     "views": "6,394",
+     "videos": "12"
     },
     {
-      "label": "مشاهدات",
-      "value": "31,715",
-      "note": "شيفو 5,947 + فكرة 5,023 + مؤمن 20,745"
+     "name": "تيك توك",
+     "handle": "@she_foo_",
+     "followers": "1",
+     "likes": "9"
     },
     {
-      "label": "فيديوهات",
-      "value": "31",
-      "note": "شيفو 12 · فكرة 10 · مؤمن 9"
-    },
-    {
-      "label": "لايكات",
-      "value": "لسه",
-      "note": "محتاجة حساب الاستوديو",
-      "empty": true
+     "name": "فيسبوك",
+     "pending": true
     }
-  ],
-  "channels": [
+   ]
+  },
+  {
+   "name": "فكرة في دقيقة",
+   "tag": "معلومة في دقيقة",
+   "platforms": [
     {
-      "name": "SheFoÕ · شيفو",
-      "tag": "حكايات غريبة وكورة",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@She_foO",
-          "followers": "19",
-          "views": "5,947",
-          "videos": "12"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@she_foo_",
-          "followers": "0",
-          "likes": "0"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
-      ]
+     "name": "يوتيوب",
+     "handle": "@minuteidea1",
+     "followers": "9",
+     "views": "5,229",
+     "videos": "10"
     },
     {
-      "name": "فكرة في دقيقة",
-      "tag": "معلومة في دقيقة",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@minuteidea1",
-          "followers": "9",
-          "views": "5,023",
-          "videos": "10"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@minuteidea.1",
-          "followers": "0",
-          "likes": "0"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
-      ]
+     "name": "تيك توك",
+     "handle": "@minuteidea.1",
+     "followers": "0",
+     "likes": "0"
     },
     {
-      "name": "مؤمن | Mo'men",
-      "tag": "محتوى إسلامي",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@Mo2MeN.Tv1",
-          "followers": "1.29K",
-          "views": "20,745",
-          "videos": "9"
-        }
-      ]
+     "name": "فيسبوك",
+     "pending": true
     }
-  ],
-  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 1 ديسمبر",
-  "videos": [
+   ]
+  },
+  {
+   "name": "مؤمن | Mo'men",
+   "tag": "محتوى إسلامي",
+   "platforms": [
     {
-      "time": "12:00 م",
-      "title": "دعاء التائب",
-      "channel": "مؤمن",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/A-kF-oC476c"
-    },
-    {
-      "time": "6:00 م",
-      "title": "أغنى الناس",
-      "channel": "مؤمن",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/pzzlmWdkorw"
-    },
-    {
-      "time": "1:00 م",
-      "title": "الراجل اللي نجا من قنبلتين نوويتين",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/MN9oKF0tzFo"
-    },
-    {
-      "time": "6:00 م",
-      "title": "عاصفة شمسية كادت تحرق العالم سنة 1859",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/9EF4Qp5sN_Y"
-    },
-    {
-      "time": "7:00 م",
-      "title": "47% من يومك",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/FxjyAKMC7mk"
+     "name": "يوتيوب",
+     "handle": "@Mo2MeN.Tv1",
+     "followers": "1.29K",
+     "views": "20,957",
+     "videos": "10"
     }
-  ],
-  "top": [
-    {
-      "title": "أفضل عبادة تستقبل بها ليلة القدر ٢٧ رمضان",
-      "channel": "مؤمن",
-      "views": "10,377",
-      "value": 10377
-    },
-    {
-      "title": "عاقبهم بالتخلي وستندهش بالنتيجة",
-      "channel": "مؤمن",
-      "views": "9,896",
-      "value": 9896
-    },
-    {
-      "title": "القطة بتخرخر إزاي؟",
-      "channel": "شيفو",
-      "views": "1,461",
-      "value": 1461
-    },
-    {
-      "title": "ليه بتنسى إنت داخل الأوضة ليه؟",
-      "channel": "فكرة",
-      "views": "1,254",
-      "value": 1254
-    },
-    {
-      "title": "طاعون الرقص 1518",
-      "channel": "شيفو",
-      "views": "1,233",
-      "value": 1233
-    },
-    {
-      "title": "مكان واحد للحاجة",
-      "channel": "فكرة",
-      "views": "1,016",
-      "value": 1016
-    }
-  ],
-  "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
+   ]
+  }
+ ],
+ "videosDate": "آخر فيديوهات نزلت — الأربعاء 2 ديسمبر",
+ "videos": [
+  {
+   "time": "12:00 م",
+   "title": "ليس الرضا أن لا تتألم",
+   "channel": "مؤمن",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/uI7YJSY4HHY"
+  },
+  {
+   "time": "12:00 م",
+   "title": "دعاء التائب",
+   "channel": "مؤمن",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/A-kF-oC476c"
+  },
+  {
+   "time": "6:00 م",
+   "title": "أغنى الناس",
+   "channel": "مؤمن",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/pzzlmWdkorw"
+  },
+  {
+   "time": "1:00 م",
+   "title": "الراجل اللي نجا من قنبلتين نوويتين",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/MN9oKF0tzFo"
+  },
+  {
+   "time": "6:00 م",
+   "title": "عاصفة شمسية كادت تحرق العالم سنة 1859",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/9EF4Qp5sN_Y"
+  },
+  {
+   "time": "7:00 م",
+   "title": "47% من يومك",
+   "channel": "فكرة",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/FxjyAKMC7mk"
+  }
+ ],
+ "top": [
+  {
+   "title": "أفضل عبادة تستقبل بها ليلة القدر ٢٧ رمضان",
+   "channel": "مؤمن",
+   "views": "10,377",
+   "value": 10377
+  },
+  {
+   "title": "عاقبهم بالتخلي وستندهش بالنتيجة",
+   "channel": "مؤمن",
+   "views": "9,896",
+   "value": 9896
+  },
+  {
+   "title": "القطة بتخرخر إزاي؟",
+   "channel": "شيفو",
+   "views": "1,461",
+   "value": 1461
+  },
+  {
+   "title": "ليه بتنسى إنت داخل الأوضة ليه؟",
+   "channel": "فكرة",
+   "views": "1,254",
+   "value": 1254
+  },
+  {
+   "title": "طاعون الرقص 1518",
+   "channel": "شيفو",
+   "views": "1,233",
+   "value": 1233
+  },
+  {
+   "title": "مكان واحد للحاجة",
+   "channel": "فكرة",
+   "views": "1,016",
+   "value": 1016
+  }
+ ],
+ "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
