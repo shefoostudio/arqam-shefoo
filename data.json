@@ -8,13 +8,13 @@
   },
   {
    "label": "مشاهدات",
-   "value": "32,580",
-   "note": "شيفو 6,394 + فكرة 5,229 + مؤمن 20,957"
+   "value": "32,617",
+   "note": "شيفو 6,394 + فكرة 5,229 + مؤمن 20,957 + Odd Minute 37"
   },
   {
    "label": "فيديوهات",
-   "value": "32",
-   "note": "شيفو 12 · فكرة 10 · مؤمن 10"
+   "value": "35",
+   "note": "شيفو 12 · فكرة 10 · مؤمن 10 · Odd Minute 3"
   },
   {
    "label": "لايكات",
@@ -82,6 +82,19 @@
      "videos": "10"
     }
    ]
+  },
+  {
+   "name": "Odd Minute",
+   "tag": "حكايات غريبة بالإنجليزي",
+   "platforms": [
+    {
+     "name": "يوتيوب",
+     "handle": "@OddMinuteChannel",
+     "followers": "لسه",
+     "views": "37",
+     "videos": "3"
+    }
+   ]
   }
  ],
  "videosDate": "آخر فيديوهات نزلت — الأربعاء 2 ديسمبر",
@@ -127,6 +140,27 @@
    "channel": "فكرة",
    "status": "منشور",
    "url": "https://youtube.com/shorts/FxjyAKMC7mk"
+  },
+  {
+   "time": "9:00 م",
+   "title": "Australia Declared War on Birds, and Lost",
+   "channel": "Odd Minute",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/bz-bVJK3BSk"
+  },
+  {
+   "time": "8:14 م",
+   "title": "The Day a Wave of Syrup Flooded Boston",
+   "channel": "Odd Minute",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/9Xxir0CYuX8"
+  },
+  {
+   "time": "3:18 ص",
+   "title": "The Town That Couldn't Stop Dancing",
+   "channel": "Odd Minute",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/ZI2WpJlFj40"
   }
  ],
  "top": [
