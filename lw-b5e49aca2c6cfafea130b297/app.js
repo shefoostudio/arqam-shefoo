@@ -54,11 +54,11 @@
       h += grp('مشاهدات كل فيديو', 'أعلى الفيديوهات', '<ul class="dash-bars">' + d.topVideos.map(function (v) { return '<li class="dash-bar"><div class="dash-bar-head"><span class="dash-bar-title">' + esc(v.title) + '</span><span class="dash-bar-value">' + esc(v.views) + '</span></div><div class="dash-bar-track"><div class="dash-bar-fill" style="width:' + Math.max(6, Math.round(v.value / max * 100)) + '%"></div></div><span class="dash-bar-ch">' + esc(v.channel) + '</span></li>'; }).join('') + '</ul>');
       h += '<p class="dash-hint">' + esc(d.hint) + '</p>';
     } else {
-      if (cur.rows && cur.rows.length) h += grp('مصدر الصوت', 'الصوت جاي منين', '<section class="dash-ch"><dl class="map-rows">' + cur.rows.map(function (r) { return '<div class="map-row"><dd class="map-val"><bdi>' + esc(r.value) + '</bdi></dd></div>'; }).join('') + '</dl></section>');
+      if (cur.rows && cur.rows.length) h += grp(cur.id === 'blog' ? 'المدونة' : 'مصدر الصوت', cur.id === 'blog' ? 'عالم شيفو' : 'الصوت جاي منين', '<section class="dash-ch"><dl class="map-rows">' + cur.rows.map(function (r) { return '<div class="map-row">' + (r.label ? '<dt class="map-slots">' + esc(r.label) + '</dt>' : '') + '<dd class="map-val' + (r.pending ? ' is-pending' : '') + '"><bdi>' + esc(r.value) + '</bdi></dd></div>'; }).join('') + '</dl></section>');
       var vids = cur.vid ? d.todayVideos.filter(function (v) { return v.channel === cur.vid; }).concat(d.upcomingVideos.filter(function (v) { return v.channel === cur.vid; })) : [];
       if (vids.length) h += grp('الفيديوهات', 'نزل وجاي', '<div class="dash-vids">' + vids.map(vidHtml).join('') + '</div>');
       if (cur.week) h += grp('الجدول', 'الأسبوع يوم بيوم', '<div class="map-week">' + cur.week.map(function (w) { return '<div class="map-day"><strong>' + esc(w.day) + '</strong><span class="map-slots">' + esc(w.slots) + '</span><span class="map-val' + pend(w.content) + '">' + esc(w.content) + '</span></div>'; }).join('') + '</div>');
-      if (cur.sections) h += grp('المدونة SheFoÕ Play', 'الأقسام', '<div class="map-week">' + cur.sections.map(function (x) { return '<div class="map-day"><strong>' + esc(x.name) + '</strong><span class="map-val' + pend(x.what) + '">' + esc(x.what) + '</span></div>'; }).join('') + '</div>');
+      if (cur.sections) h += grp('المدونة', 'الأقسام', '<div class="map-week">' + cur.sections.map(function (x) { return '<div class="map-day"><strong>' + esc(x.name) + '</strong><span class="map-val' + pend(x.what) + '">' + esc(x.what) + '</span></div>'; }).join('') + '</div>');
     }
     h += '<button type="button" class="lockbtn" id="lk">قفل</button>';
     var app = $('app'); app.innerHTML = h;
