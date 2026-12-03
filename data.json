@@ -1,20 +1,20 @@
 {
- "updated": "الخميس 3 ديسمبر، 12:40 م",
+ "updated": "الجمعة 4 ديسمبر، 12:35 ص",
  "stats": [
   {
    "label": "متابعين",
-   "value": "35",
-   "note": "يوتيوب 34 · تيك توك 1 · فيسبوك لسه"
+   "value": "42",
+   "note": "يوتيوب 41 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
   },
   {
    "label": "مشاهدات",
-   "value": "13,896",
-   "note": "شيفو 6,636 + فكرة 7,184 + Odd Minute 76 (من غير SheFoÕ X الموقوفة)"
+   "value": "14,120",
+   "note": "شيفو 6,647 + فكرة 7,369 + Odd Minute 104 (من غير SheFoÕ X: 17,452)"
   },
   {
    "label": "فيديوهات",
-   "value": "30",
-   "note": "شيفو 14 · فكرة 12 · Odd Minute 4"
+   "value": "36",
+   "note": "شيفو 17 · فكرة 14 · Odd Minute 5 (من غير SheFoÕ X: 24)"
   },
   {
    "label": "لايكات",
@@ -31,15 +31,15 @@
     {
      "name": "يوتيوب",
      "handle": "@She_foO",
-     "followers": "20",
-     "views": "6,636",
-     "videos": "14"
+     "followers": "21",
+     "views": "6,647",
+     "videos": "17"
     },
     {
      "name": "تيك توك",
      "handle": "@she_foo_",
      "followers": "1",
-     "likes": "12"
+     "likes": "18"
     },
     {
      "name": "فيسبوك",
@@ -54,9 +54,9 @@
     {
      "name": "يوتيوب",
      "handle": "@minuteidea1",
-     "followers": "14",
-     "views": "7,184",
-     "videos": "12"
+     "followers": "20",
+     "views": "7,369",
+     "videos": "14"
     },
     {
      "name": "تيك توك",
@@ -78,27 +78,69 @@
      "name": "يوتيوب",
      "handle": "@OddMinuteChannel",
      "followers": "لسه",
-     "views": "76",
-     "videos": "4"
+     "views": "104",
+     "videos": "5"
     }
    ]
   },
   {
    "name": "SheFoÕ X",
-   "tag": "قناة ألعاب الكورة (موقوفة)",
+   "tag": "قناة eFootball",
    "platforms": [
     {
      "name": "يوتيوب",
      "handle": "@SheFoÕ_X",
-     "followers": "3.88 ألف",
-     "views": "17,451",
+     "followers": "3.89 ألف",
+     "views": "17,452",
      "videos": "24"
     }
    ]
   }
  ],
- "videosDate": "آخر فيديوهات نزلت — الأربعاء 2 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الخميس 3 ديسمبر",
  "videos": [
+  {
+   "time": "9:00 م",
+   "title": "الراجل اللي باع وقته… وندم | حكاية سمير",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/u15LQtalBV4"
+  },
+  {
+   "time": "8:00 م",
+   "title": "The Dead Man Who Fooled Hitler",
+   "channel": "Odd Minute",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/XI4XsRUUsjY"
+  },
+  {
+   "time": "7:00 م",
+   "title": "اختبر نفسك بدل ما تعيد القراية",
+   "channel": "فكرة",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/a4XQBAiws-I"
+  },
+  {
+   "time": "6:00 م",
+   "title": "مخطوطة فوينيتش: الكتاب اللي محدش عرف يقراه",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/1eeo_A8SM_o"
+  },
+  {
+   "time": "3:00 م",
+   "title": "جرب خطة لو وبعدين",
+   "channel": "فكرة",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/GpjKe73nYI8"
+  },
+  {
+   "time": "1:00 م",
+   "title": "فرخة عاشت 18 شهر من غير راس",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/jxQoWJKEqA4"
+  },
   {
    "time": "6:00 م",
    "title": "سفينة ماشية لوحدها ومفيهاش حد | ماري سيليست",
@@ -133,48 +175,6 @@
    "channel": "Odd Minute",
    "status": "منشور",
    "url": "https://youtube.com/shorts/soVFusgq4S8"
-  },
-  {
-   "time": "1:00 م",
-   "title": "الراجل اللي نجا من قنبلتين نوويتين",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/MN9oKF0tzFo"
-  },
-  {
-   "time": "6:00 م",
-   "title": "عاصفة شمسية كادت تحرق العالم سنة 1859",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/9EF4Qp5sN_Y"
-  },
-  {
-   "time": "7:00 م",
-   "title": "47% من يومك",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/FxjyAKMC7mk"
-  },
-  {
-   "time": "9:00 م",
-   "title": "Australia Declared War on Birds, and Lost",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/bz-bVJK3BSk"
-  },
-  {
-   "time": "8:14 م",
-   "title": "The Day a Wave of Syrup Flooded Boston",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/9Xxir0CYuX8"
-  },
-  {
-   "time": "3:18 ص",
-   "title": "The Town That Couldn't Stop Dancing",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/ZI2WpJlFj40"
   }
  ],
  "top": [
