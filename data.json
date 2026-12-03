@@ -9,7 +9,7 @@
   {
    "label": "مشاهدات",
    "value": "13,896",
-   "note": "شيفو 6,636 + فكرة 7,184 + Odd Minute 76"
+   "note": "شيفو 6,636 + فكرة 7,184 + Odd Minute 76 (من غير SheFoÕ X الموقوفة)"
   },
   {
    "label": "فيديوهات",
@@ -80,6 +80,19 @@
      "followers": "لسه",
      "views": "76",
      "videos": "4"
+    }
+   ]
+  },
+  {
+   "name": "SheFoÕ X",
+   "tag": "قناة ألعاب الكورة (موقوفة)",
+   "platforms": [
+    {
+     "name": "يوتيوب",
+     "handle": "@SheFoÕ_X",
+     "followers": "3.88 ألف",
+     "views": "17,451",
+     "videos": "24"
     }
    ]
   }
