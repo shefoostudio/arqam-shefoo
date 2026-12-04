@@ -1,20 +1,20 @@
 {
- "updated": "الجمعة 4 ديسمبر، 12:30 م",
+ "updated": "السبت 5 ديسمبر، 12:30 ص",
  "stats": [
   {
    "label": "متابعين",
-   "value": "45",
-   "note": "يوتيوب 44 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+   "value": "57",
+   "note": "يوتيوب 56 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
   },
   {
    "label": "مشاهدات",
-   "value": "16,146",
-   "note": "شيفو 7,281 + فكرة 8,750 + Odd Minute 115 (من غير SheFoÕ X: 21,165)"
+   "value": "18,212",
+   "note": "شيفو 8,771 + فكرة 9,317 + Odd Minute 124 (من غير SheFoÕ X: 21,883)"
   },
   {
    "label": "فيديوهات",
-   "value": "36",
-   "note": "شيفو 17 · فكرة 14 · Odd Minute 5 (من غير SheFoÕ X: 25)"
+   "value": "41",
+   "note": "شيفو 19 · فكرة 16 · Odd Minute 6 (من غير SheFoÕ X: 25)"
   },
   {
    "label": "لايكات",
@@ -31,9 +31,9 @@
     {
      "name": "يوتيوب",
      "handle": "@She_foO",
-     "followers": "27",
-     "views": "7,281",
-     "videos": "17"
+     "followers": "33",
+     "views": "8,771",
+     "videos": "19"
     },
     {
      "name": "تيك توك",
@@ -54,9 +54,9 @@
     {
      "name": "يوتيوب",
      "handle": "@minuteidea1",
-     "followers": "17",
-     "views": "8,750",
-     "videos": "14"
+     "followers": "23",
+     "views": "9,317",
+     "videos": "16"
     },
     {
      "name": "تيك توك",
@@ -78,8 +78,8 @@
      "name": "يوتيوب",
      "handle": "@OddMinuteChannel",
      "followers": "لسه",
-     "views": "115",
-     "videos": "5"
+     "views": "124",
+     "videos": "6"
     }
    ]
   },
@@ -91,14 +91,49 @@
      "name": "يوتيوب",
      "handle": "@SheFoÕ_X",
      "followers": "3.89 ألف",
-     "views": "21,165",
+     "views": "21,883",
      "videos": "25"
     }
    ]
   }
  ],
- "videosDate": "آخر فيديوهات نزلت — الخميس 3 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الجمعة 4 ديسمبر",
  "videos": [
+  {
+   "time": "8:00 م",
+   "title": "The Ship Found Sailing With Nobody on Board",
+   "channel": "Odd Minute",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/nSIAIrQAQRw"
+  },
+  {
+   "time": "7:00 م",
+   "title": "ليه بتصحى تعبان؟ سر دورات النوم",
+   "channel": "فكرة",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/mAa0GUoXmrg"
+  },
+  {
+   "time": "6:00 م",
+   "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/njq28DYFFBg"
+  },
+  {
+   "time": "3:00 م",
+   "title": "طريقة فاينمان: افهم أي حاجة أسرع",
+   "channel": "فكرة",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/GolInevr8Qc"
+  },
+  {
+   "time": "3:00 م",
+   "title": "الوحيدة اللي نجت من سقطة 10 كيلومتر",
+   "channel": "شيفو",
+   "status": "منشور",
+   "url": "https://youtube.com/shorts/kHiHyqHTXSU"
+  },
   {
    "time": "9:00 م",
    "title": "الراجل اللي باع وقته… وندم | حكاية سمير",
@@ -140,41 +175,6 @@
    "channel": "شيفو",
    "status": "منشور",
    "url": "https://youtube.com/shorts/jxQoWJKEqA4"
-  },
-  {
-   "time": "6:00 م",
-   "title": "سفينة ماشية لوحدها ومفيهاش حد | ماري سيليست",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/2alK2nPQtjc"
-  },
-  {
-   "time": "1:00 م",
-   "title": "وباء الضحك في تنجانيقا 1962",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/skljZSTgBas"
-  },
-  {
-   "time": "7:00 م",
-   "title": "التكرار على فترات",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/PDrdnEaa3TI"
-  },
-  {
-   "time": "3:00 م",
-   "title": "ليه العسل مبيبوظش؟",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/Kxgi-ux1PX0"
-  },
-  {
-   "time": "8:00 م",
-   "title": "The Park Ranger Struck by Lightning Seven Times",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/soVFusgq4S8"
   }
  ],
  "top": [
@@ -185,16 +185,22 @@
    "value": 1461
   },
   {
-   "title": "اختبر نفسك بدل ما تعيد القراية",
-   "channel": "فكرة",
-   "views": "1,333",
-   "value": 1333
+   "title": "الراجل اللي باع وقته… وندم",
+   "channel": "شيفو",
+   "views": "1,378",
+   "value": 1378
   },
   {
-   "title": "ليه بتنسى إنت داخل الأوضة ليه؟",
+   "title": "التكرار على فترات",
    "channel": "فكرة",
-   "views": "1,253",
-   "value": 1253
+   "views": "1,301",
+   "value": 1301
+  },
+  {
+   "title": "اختبر نفسك بدل ما تعيد القراية",
+   "channel": "فكرة",
+   "views": "1,260",
+   "value": 1260
   },
   {
    "title": "طاعون الرقص 1518",
@@ -203,16 +209,10 @@
    "value": 1234
   },
   {
-   "title": "فيضان بيرة غرق حي كامل في لندن",
+   "title": "مخطوطة فوينيتش",
    "channel": "شيفو",
-   "views": "1,100",
-   "value": 1100
-  },
-  {
-   "title": "التكرار على فترات",
-   "channel": "فكرة",
-   "views": "1,073",
-   "value": 1073
+   "views": "1,168",
+   "value": 1168
   }
  ],
  "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
