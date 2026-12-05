@@ -1,219 +1,219 @@
 {
- "updated": "السبت 5 ديسمبر، 12:30 ص",
- "stats": [
-  {
-   "label": "متابعين",
-   "value": "57",
-   "note": "يوتيوب 56 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
-  },
-  {
-   "label": "مشاهدات",
-   "value": "18,212",
-   "note": "شيفو 8,771 + فكرة 9,317 + Odd Minute 124 (من غير SheFoÕ X: 21,883)"
-  },
-  {
-   "label": "فيديوهات",
-   "value": "41",
-   "note": "شيفو 19 · فكرة 16 · Odd Minute 6 (من غير SheFoÕ X: 25)"
-  },
-  {
-   "label": "لايكات",
-   "value": "لسه",
-   "note": "محتاجة حساب الاستوديو",
-   "empty": true
-  }
- ],
- "channels": [
-  {
-   "name": "SheFoÕ · شيفو",
-   "tag": "حكايات غريبة وكورة",
-   "platforms": [
+  "updated": "آخر تحديث: السبت 5 ديسمبر، 12:45 م",
+  "stats": [
     {
-     "name": "يوتيوب",
-     "handle": "@She_foO",
-     "followers": "33",
-     "views": "8,771",
-     "videos": "19"
+      "label": "متابعين",
+      "value": "58",
+      "note": "يوتيوب 57 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
-     "name": "تيك توك",
-     "handle": "@she_foo_",
-     "followers": "1",
-     "likes": "18"
+      "label": "مشاهدات",
+      "value": "19,704",
+      "note": "شيفو 9,664 + فكرة 9,901 + Odd Minute 139 (من غير SheFoÕ X: 22,544)"
     },
     {
-     "name": "فيسبوك",
-     "pending": true
-    }
-   ]
-  },
-  {
-   "name": "فكرة في دقيقة",
-   "tag": "معلومة في دقيقة",
-   "platforms": [
-    {
-     "name": "يوتيوب",
-     "handle": "@minuteidea1",
-     "followers": "23",
-     "views": "9,317",
-     "videos": "16"
+      "label": "فيديوهات",
+      "value": "41",
+      "note": "شيفو 19 · فكرة 16 · Odd Minute 6 (من غير SheFoÕ X: 25)"
     },
     {
-     "name": "تيك توك",
-     "handle": "@minuteidea.1",
-     "followers": "0",
-     "likes": "0"
+      "label": "لايكات",
+      "value": "لسه",
+      "note": "محتاجة حساب الاستوديو",
+      "empty": true
+    }
+  ],
+  "channels": [
+    {
+      "name": "SheFoÕ · شيفو",
+      "tag": "حكايات غريبة وكورة",
+      "platforms": [
+        {
+          "name": "يوتيوب",
+          "handle": "@She_foO",
+          "followers": "34",
+          "views": "9,664",
+          "videos": "19"
+        },
+        {
+          "name": "تيك توك",
+          "handle": "@she_foo_",
+          "followers": "1",
+          "likes": "18"
+        },
+        {
+          "name": "فيسبوك",
+          "pending": true
+        }
+      ]
     },
     {
-     "name": "فيسبوك",
-     "pending": true
-    }
-   ]
-  },
-  {
-   "name": "Odd Minute",
-   "tag": "حكايات غريبة بالإنجليزي",
-   "platforms": [
+      "name": "فكرة في دقيقة",
+      "tag": "معلومة في دقيقة",
+      "platforms": [
+        {
+          "name": "يوتيوب",
+          "handle": "@minuteidea1",
+          "followers": "23",
+          "views": "9,901",
+          "videos": "16"
+        },
+        {
+          "name": "تيك توك",
+          "handle": "@minuteidea.1",
+          "followers": "0",
+          "likes": "0"
+        },
+        {
+          "name": "فيسبوك",
+          "pending": true
+        }
+      ]
+    },
     {
-     "name": "يوتيوب",
-     "handle": "@OddMinuteChannel",
-     "followers": "لسه",
-     "views": "124",
-     "videos": "6"
-    }
-   ]
-  },
-  {
-   "name": "SheFoÕ X",
-   "tag": "قناة eFootball",
-   "platforms": [
+      "name": "Odd Minute",
+      "tag": "حكايات غريبة بالإنجليزي",
+      "platforms": [
+        {
+          "name": "يوتيوب",
+          "handle": "@OddMinuteChannel",
+          "followers": "لسه",
+          "views": "139",
+          "videos": "6"
+        }
+      ]
+    },
     {
-     "name": "يوتيوب",
-     "handle": "@SheFoÕ_X",
-     "followers": "3.89 ألف",
-     "views": "21,883",
-     "videos": "25"
+      "name": "SheFoÕ X",
+      "tag": "قناة eFootball",
+      "platforms": [
+        {
+          "name": "يوتيوب",
+          "handle": "@SheFoÕ_X",
+          "followers": "3.89 ألف",
+          "views": "22,544",
+          "videos": "25"
+        }
+      ]
     }
-   ]
-  }
- ],
- "videosDate": "آخر فيديوهات نزلت — الجمعة 4 ديسمبر",
- "videos": [
-  {
-   "time": "8:00 م",
-   "title": "The Ship Found Sailing With Nobody on Board",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/nSIAIrQAQRw"
-  },
-  {
-   "time": "7:00 م",
-   "title": "ليه بتصحى تعبان؟ سر دورات النوم",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/mAa0GUoXmrg"
-  },
-  {
-   "time": "6:00 م",
-   "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/njq28DYFFBg"
-  },
-  {
-   "time": "3:00 م",
-   "title": "طريقة فاينمان: افهم أي حاجة أسرع",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/GolInevr8Qc"
-  },
-  {
-   "time": "3:00 م",
-   "title": "الوحيدة اللي نجت من سقطة 10 كيلومتر",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/kHiHyqHTXSU"
-  },
-  {
-   "time": "9:00 م",
-   "title": "الراجل اللي باع وقته… وندم | حكاية سمير",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/u15LQtalBV4"
-  },
-  {
-   "time": "8:00 م",
-   "title": "The Dead Man Who Fooled Hitler",
-   "channel": "Odd Minute",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/XI4XsRUUsjY"
-  },
-  {
-   "time": "7:00 م",
-   "title": "اختبر نفسك بدل ما تعيد القراية",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/a4XQBAiws-I"
-  },
-  {
-   "time": "6:00 م",
-   "title": "مخطوطة فوينيتش: الكتاب اللي محدش عرف يقراه",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/1eeo_A8SM_o"
-  },
-  {
-   "time": "3:00 م",
-   "title": "جرب خطة لو وبعدين",
-   "channel": "فكرة",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/GpjKe73nYI8"
-  },
-  {
-   "time": "1:00 م",
-   "title": "فرخة عاشت 18 شهر من غير راس",
-   "channel": "شيفو",
-   "status": "منشور",
-   "url": "https://youtube.com/shorts/jxQoWJKEqA4"
-  }
- ],
- "top": [
-  {
-   "title": "القطة بتخرخر إزاي؟",
-   "channel": "شيفو",
-   "views": "1,461",
-   "value": 1461
-  },
-  {
-   "title": "الراجل اللي باع وقته… وندم",
-   "channel": "شيفو",
-   "views": "1,378",
-   "value": 1378
-  },
-  {
-   "title": "التكرار على فترات",
-   "channel": "فكرة",
-   "views": "1,301",
-   "value": 1301
-  },
-  {
-   "title": "اختبر نفسك بدل ما تعيد القراية",
-   "channel": "فكرة",
-   "views": "1,260",
-   "value": 1260
-  },
-  {
-   "title": "طاعون الرقص 1518",
-   "channel": "شيفو",
-   "views": "1,234",
-   "value": 1234
-  },
-  {
-   "title": "مخطوطة فوينيتش",
-   "channel": "شيفو",
-   "views": "1,168",
-   "value": 1168
-  }
- ],
- "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
+  ],
+  "videosDate": "آخر فيديوهات نزلت — الجمعة 4 ديسمبر",
+  "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Ship Found Sailing With Nobody on Board",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/nSIAIrQAQRw"
+    },
+    {
+      "time": "7:00 م",
+      "title": "ليه بتصحى تعبان؟ سر دورات النوم",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/mAa0GUoXmrg"
+    },
+    {
+      "time": "6:00 م",
+      "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/njq28DYFFBg"
+    },
+    {
+      "time": "3:00 م",
+      "title": "طريقة فاينمان: افهم أي حاجة أسرع",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/GolInevr8Qc"
+    },
+    {
+      "time": "3:00 م",
+      "title": "الوحيدة اللي نجت من سقطة 10 كيلومتر",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/kHiHyqHTXSU"
+    },
+    {
+      "time": "9:00 م",
+      "title": "الراجل اللي باع وقته… وندم | حكاية سمير",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/u15LQtalBV4"
+    },
+    {
+      "time": "8:00 م",
+      "title": "The Dead Man Who Fooled Hitler",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/XI4XsRUUsjY"
+    },
+    {
+      "time": "7:00 م",
+      "title": "اختبر نفسك بدل ما تعيد القراية",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/a4XQBAiws-I"
+    },
+    {
+      "time": "6:00 م",
+      "title": "مخطوطة فوينيتش: الكتاب اللي محدش عرف يقراه",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/1eeo_A8SM_o"
+    },
+    {
+      "time": "3:00 م",
+      "title": "جرب خطة لو وبعدين",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/GpjKe73nYI8"
+    },
+    {
+      "time": "1:00 م",
+      "title": "فرخة عاشت 18 شهر من غير راس",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/jxQoWJKEqA4"
+    }
+  ],
+  "top": [
+    {
+      "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
+      "channel": "شيفو",
+      "views": "1,774",
+      "value": 1774
+    },
+    {
+      "title": "القطة بتخرخر إزاي؟",
+      "channel": "شيفو",
+      "views": "1,461",
+      "value": 1461
+    },
+    {
+      "title": "الراجل اللي باع وقته… وندم",
+      "channel": "شيفو",
+      "views": "1,391",
+      "value": 1391
+    },
+    {
+      "title": "التكرار على فترات",
+      "channel": "فكرة",
+      "views": "1,303",
+      "value": 1303
+    },
+    {
+      "title": "اختبر نفسك بدل ما تعيد القراية",
+      "channel": "فكرة",
+      "views": "1,261",
+      "value": 1261
+    },
+    {
+      "title": "مخطوطة فوينيتش",
+      "channel": "شيفو",
+      "views": "1,238",
+      "value": 1238
+    }
+  ],
+  "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
