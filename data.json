@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأحد 6 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الاثنين 7 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "65",
-      "note": "يوتيوب 64 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "67",
+      "note": "يوتيوب 66 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "28,065",
-      "note": "شيفو 13,771 + فكرة 14,035 + Odd Minute 259 (من غير SheFoÕ X: 22,976)"
+      "value": "28,780",
+      "note": "شيفو 14,218 + فكرة 14,115 + Odd Minute 447 (من غير SheFoÕ X: 23,058)"
     },
     {
       "label": "فيديوهات",
-      "value": "45",
-      "note": "شيفو 20 · فكرة 18 · Odd Minute 7 (من غير SheFoÕ X: 25)"
+      "value": "49",
+      "note": "شيفو 21 · فكرة 20 · Odd Minute 8 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "38",
-          "views": "13,771",
-          "videos": "20"
+          "followers": "39",
+          "views": "14,218",
+          "videos": "21"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "24",
-          "views": "14,035",
-          "videos": "18"
+          "followers": "25",
+          "views": "14,115",
+          "videos": "20"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "2",
-          "views": "259",
-          "videos": "7"
+          "views": "447",
+          "videos": "8"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "22,976",
+          "views": "23,058",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — السبت 5 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأحد 6 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Summer London Smelled So Bad Parliament Panicked",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/evMCGTWO9zA"
+    },
+    {
+      "time": "7:00 م",
+      "title": "إنت مش بتدور على الحقيقة... بتدور على تأكيد | الانحياز التأكيدي",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/lurDtgKr2HQ"
+    },
+    {
+      "time": "3:00 م",
+      "title": "آخر لحظة بتحدد رأيك في كل حاجة | تأثير القمة والنهاية",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/-3GvagEc0Tg"
+    },
+    {
+      "time": "3:00 م",
+      "title": "الراجل اللي عاش 133 يوم لوحده في البحر | بون ليم",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/higO8Cct51c"
+    },
     {
       "time": "8:00 م",
       "title": "Why Your Cat's Purr Is Stranger Than You Think",
@@ -126,73 +154,38 @@
       "channel": "فكرة",
       "status": "منشور",
       "url": "https://youtube.com/shorts/StZ_NdgPe18"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Ship Found Sailing With Nobody on Board",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/nSIAIrQAQRw"
-    },
-    {
-      "time": "7:00 م",
-      "title": "ليه بتصحى تعبان؟ سر دورات النوم",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/mAa0GUoXmrg"
-    },
-    {
-      "time": "6:00 م",
-      "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/njq28DYFFBg"
-    },
-    {
-      "time": "3:00 م",
-      "title": "طريقة فاينمان: افهم أي حاجة أسرع",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/GolInevr8Qc"
-    },
-    {
-      "time": "3:00 م",
-      "title": "الوحيدة اللي نجت من سقطة 10 كيلومتر",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/kHiHyqHTXSU"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,448",
-      "value": 2448
+      "views": "2,470",
+      "value": 2470
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,615",
-      "value": 1615
-    },
-    {
-      "title": "القطة بتخرخر إزاي؟",
-      "channel": "شيفو",
-      "views": "1,461",
-      "value": 1461
+      "views": "1,823",
+      "value": 1823
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,457",
-      "value": 1457
+      "views": "1,469",
+      "value": 1469
+    },
+    {
+      "title": "القطة بتخرخر إزاي؟",
+      "channel": "شيفو",
+      "views": "1,467",
+      "value": 1467
     },
     {
       "title": "أول رقم بتشوفه بيمسك قرارك",
       "channel": "فكرة",
-      "views": "1,322",
-      "value": 1322
+      "views": "1,321",
+      "value": 1321
     },
     {
       "title": "التكرار على فترات",
