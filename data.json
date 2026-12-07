@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الاثنين 7 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الثلاثاء 8 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "68",
-      "note": "يوتيوب 67 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "76",
+      "note": "يوتيوب 75 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "31,748",
-      "note": "شيفو 15,049 + فكرة 16,076 + Odd Minute 623 (من غير SheFoÕ X: 23,164)"
+      "value": "32,105",
+      "note": "شيفو 15,174 + فكرة 16,194 + Odd Minute 737 (من غير SheFoÕ X: 23,193)"
     },
     {
       "label": "فيديوهات",
-      "value": "49",
-      "note": "شيفو 21 · فكرة 20 · Odd Minute 8 (من غير SheFoÕ X: 25)"
+      "value": "53",
+      "note": "شيفو 22 · فكرة 22 · Odd Minute 9 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "39",
-          "views": "15,049",
-          "videos": "21"
+          "followers": "40",
+          "views": "15,174",
+          "videos": "22"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "26",
-          "views": "16,076",
-          "videos": "20"
+          "followers": "32",
+          "views": "16,194",
+          "videos": "22"
         },
         {
           "name": "تيك توك",
@@ -77,9 +77,9 @@
         {
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
-          "followers": "2",
-          "views": "623",
-          "videos": "8"
+          "followers": "3",
+          "views": "737",
+          "videos": "9"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,164",
+          "views": "23,193",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأحد 6 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الاثنين 7 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Explosion That Left No Crater",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/C8qT_cZ6zBg"
+    },
+    {
+      "time": "7:00 م",
+      "title": "عايز تحفظ؟ اقراها بصوت عالي | تأثير الإنتاج",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/mvNq6QfUQMM"
+    },
+    {
+      "time": "6:40 م",
+      "title": "تسعة شباب خرجوا من الخيمة حافيين ومحدش رجع | لغز ممر دياتلوف",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/ulnVnTt05V4"
+    },
+    {
+      "time": "3:00 م",
+      "title": "ليه بتخاف من الطيارة أكتر من العربية؟ | انحياز التوافر",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/8bm68whumLk"
+    },
     {
       "time": "8:00 م",
       "title": "The Summer London Smelled So Bad Parliament Panicked",
@@ -126,54 +154,26 @@
       "channel": "شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/higO8Cct51c"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Why Your Cat's Purr Is Stranger Than You Think",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/Dk9aaqGC7XM"
-    },
-    {
-      "time": "7:00 م",
-      "title": "أول رقم بتشوفه بيمسك قرارك | تأثير الارتساء",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/Sx7U0uacQak"
-    },
-    {
-      "time": "6:00 م",
-      "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش | مايك الحديدي",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/fjdsnkJoNqk"
-    },
-    {
-      "time": "3:00 م",
-      "title": "قاعدة 80/20: 20٪ من شغلك بتعمل 80٪ من النتيجة",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/StZ_NdgPe18"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,493",
-      "value": 2493
+      "views": "2,517",
+      "value": 2517
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,911",
-      "value": 1911
+      "views": "1,930",
+      "value": 1930
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,479",
-      "value": 1479
+      "views": "1,487",
+      "value": 1487
     },
     {
       "title": "القطة بتخرخر إزاي؟",
@@ -184,14 +184,14 @@
     {
       "title": "أول رقم بتشوفه بيمسك قرارك",
       "channel": "فكرة",
-      "views": "1,324",
-      "value": 1324
+      "views": "1,329",
+      "value": 1329
     },
     {
       "title": "التكرار على فترات",
       "channel": "فكرة",
-      "views": "1,307",
-      "value": 1307
+      "views": "1,308",
+      "value": 1308
     }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
