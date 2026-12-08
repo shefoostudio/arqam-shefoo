@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الثلاثاء 8 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الأربعاء 9 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "76",
-      "note": "يوتيوب 75 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "78",
+      "note": "يوتيوب 77 · تيك توك 1 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "33,951",
-      "note": "شيفو 15,668 + فكرة 17,515 + Odd Minute 768 (من غير SheFoÕ X: 23,241)"
+      "value": "34,598",
+      "note": "شيفو 15,925 + فكرة 17,846 + Odd Minute 827 (من غير SheFoÕ X: 23,276)"
     },
     {
       "label": "فيديوهات",
-      "value": "53",
-      "note": "شيفو 22 · فكرة 22 · Odd Minute 9 (من غير SheFoÕ X: 25)"
+      "value": "55",
+      "note": "شيفو 23 · فكرة 22 · Odd Minute 10 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "40",
-          "views": "15,668",
-          "videos": "22"
+          "followers": "43",
+          "views": "15,925",
+          "videos": "23"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "1",
-          "likes": "18"
+          "likes": "22"
         },
         {
           "name": "فيسبوك",
@@ -54,8 +54,8 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "32",
-          "views": "17,515",
+          "followers": "31",
+          "views": "17,846",
           "videos": "22"
         },
         {
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "3",
-          "views": "768",
-          "videos": "9"
+          "views": "827",
+          "videos": "10"
         }
       ]
     },
@@ -91,14 +91,28 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,241",
+          "views": "23,276",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الاثنين 7 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 8 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Radio Signal That Never Came Back",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/vIAZakrVadM"
+    },
+    {
+      "time": "3:00 م",
+      "title": "الخزان اللي غرّق نص بوسطن في عسل أسود | طوفان العسل",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/wYlAm6zwZt8"
+    },
     {
       "time": "8:00 م",
       "title": "The Explosion That Left No Crater",
@@ -160,20 +174,20 @@
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,523",
-      "value": 2523
+      "views": "2,530",
+      "value": 2530
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,937",
-      "value": 1937
+      "views": "1,964",
+      "value": 1964
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,488",
-      "value": 1488
+      "views": "1,495",
+      "value": 1495
     },
     {
       "title": "القطة بتخرخر إزاي؟",
@@ -184,8 +198,8 @@
     {
       "title": "أول رقم بتشوفه بيمسك قرارك",
       "channel": "فكرة",
-      "views": "1,329",
-      "value": 1329
+      "views": "1,335",
+      "value": 1335
     },
     {
       "title": "التكرار على فترات",
