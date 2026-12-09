@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأربعاء 9 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الخميس 10 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "79",
-      "note": "يوتيوب 77 · تيك توك 2 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "84",
+      "note": "يوتيوب 82 · تيك توك 2 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "35,737",
-      "note": "شيفو 16,861 + فكرة 18,052 + Odd Minute 824 (من غير SheFoÕ X: 23,336)"
+      "value": "35,898",
+      "note": "شيفو 16,987 + فكرة 18,085 + Odd Minute 826 (من غير SheFoÕ X: 23,364)"
     },
     {
       "label": "فيديوهات",
-      "value": "55",
-      "note": "شيفو 23 · فكرة 22 · Odd Minute 10 (من غير SheFoÕ X: 25)"
+      "value": "58",
+      "note": "شيفو 24 · فكرة 23 · Odd Minute 11 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "43",
-          "views": "16,861",
-          "videos": "23"
+          "followers": "46",
+          "views": "16,987",
+          "videos": "24"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "31",
-          "views": "18,052",
-          "videos": "22"
+          "followers": "33",
+          "views": "18,085",
+          "videos": "23"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "3",
-          "views": "824",
-          "videos": "10"
+          "views": "826",
+          "videos": "11"
         }
       ]
     },
@@ -91,14 +91,35 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,336",
+          "views": "23,364",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 8 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأربعاء 9 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Nine Hikers Ran Out of Their Tent and Never Came Back",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/RXxQj7etR88"
+    },
+    {
+      "time": "7:00 م",
+      "title": "ليه بتحسب الوسيم أذكى؟ | تأثير الهالة",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/ZYlATVD-jEQ"
+    },
+    {
+      "time": "3:00 م",
+      "title": "السفينة اللي محدش عرف إنها قنبلة | انفجار هاليفاكس ١٩١٧",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/6PPkZnb3QdI"
+    },
     {
       "time": "8:00 م",
       "title": "The Radio Signal That Never Came Back",
@@ -147,47 +168,26 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/evMCGTWO9zA"
-    },
-    {
-      "time": "7:00 م",
-      "title": "إنت مش بتدور على الحقيقة... بتدور على تأكيد | الانحياز التأكيدي",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/lurDtgKr2HQ"
-    },
-    {
-      "time": "3:00 م",
-      "title": "آخر لحظة بتحدد رأيك في كل حاجة | تأثير القمة والنهاية",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/-3GvagEc0Tg"
-    },
-    {
-      "time": "3:00 م",
-      "title": "الراجل اللي عاش 133 يوم لوحده في البحر | بون ليم",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/higO8Cct51c"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,534",
-      "value": 2534
+      "views": "2,545",
+      "value": 2545
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,972",
-      "value": 1972
+      "views": "1,977",
+      "value": 1977
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,495",
-      "value": 1495
+      "views": "1,497",
+      "value": 1497
     },
     {
       "title": "القطة بتخرخر إزاي؟",
@@ -196,16 +196,16 @@
       "value": 1468
     },
     {
+      "title": "ليه بتخاف من الطيارة أكتر من العربية؟",
+      "channel": "فكرة",
+      "views": "1,353",
+      "value": 1353
+    },
+    {
       "title": "أول رقم بتشوفه بيمسك قرارك",
       "channel": "فكرة",
       "views": "1,335",
       "value": 1335
-    },
-    {
-      "title": "التكرار على فترات",
-      "channel": "فكرة",
-      "views": "1,308",
-      "value": 1308
     }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
