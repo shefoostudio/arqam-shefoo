@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الخميس 10 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الجمعة 11 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "83",
-      "note": "يوتيوب 81 · تيك توك 2 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "84",
+      "note": "يوتيوب 81 (فيه 33 مجمّدين لفكرة) · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "37,724",
-      "note": "شيفو 17,731 + فكرة 19,166 + Odd Minute 827 (من غير SheFoÕ X: 23,425)"
+      "value": "37,832",
+      "note": "شيفو 17,839 + فكرة 19,166 (مجمّدة) + Odd Minute 827 (من غير SheFoÕ X: 23,477)"
     },
     {
       "label": "فيديوهات",
-      "value": "58",
-      "note": "شيفو 24 · فكرة 23 · Odd Minute 11 (من غير SheFoÕ X: 25)"
+      "value": "59",
+      "note": "شيفو 24 · فكرة 23 (مجمّدة) · Odd Minute 12 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -32,13 +32,13 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "45",
-          "views": "17,731",
+          "views": "17,839",
           "videos": "24"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
-          "followers": "2",
+          "followers": "3",
           "likes": "30"
         },
         {
@@ -49,7 +49,7 @@
     },
     {
       "name": "فكرة في دقيقة",
-      "tag": "معلومة في دقيقة",
+      "tag": "معلومة في دقيقة — أرقام مجمّدة (آخر قراءة 10 ديسمبر 12:45 م)",
       "platforms": [
         {
           "name": "يوتيوب",
@@ -79,7 +79,7 @@
           "handle": "@OddMinuteChannel",
           "followers": "3",
           "views": "827",
-          "videos": "11"
+          "videos": "12"
         }
       ]
     },
@@ -91,14 +91,21 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,425",
+          "views": "23,477",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأربعاء 9 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الخميس 10 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Someone Hijacked Two TV Stations in a Rubber Mask",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/ZXJFl1-2hlE"
+    },
     {
       "time": "8:00 م",
       "title": "Nine Hikers Ran Out of Their Tent and Never Came Back",
@@ -161,21 +168,14 @@
       "channel": "فكرة",
       "status": "منشور",
       "url": "https://youtube.com/shorts/8bm68whumLk"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Summer London Smelled So Bad Parliament Panicked",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/evMCGTWO9zA"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,546",
-      "value": 2546
+      "views": "2,555",
+      "value": 2555
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
