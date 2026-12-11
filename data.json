@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الجمعة 11 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: السبت 12 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "84",
-      "note": "يوتيوب 81 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "85",
+      "note": "يوتيوب 82 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "38,398",
-      "note": "شيفو 18,405 + فكرة 19,166 (آخر قراءة) + Odd Minute 827 (من غير SheFoÕ X: 23,510)"
+      "value": "38,415",
+      "note": "شيفو 18,421 + فكرة 19,166 (آخر قراءة) + Odd Minute 828 (من غير SheFoÕ X: 23,525)"
     },
     {
       "label": "فيديوهات",
-      "value": "61",
-      "note": "شيفو 24 · فكرة 25 · Odd Minute 12 (من غير SheFoÕ X: 25)"
+      "value": "62",
+      "note": "شيفو 24 · فكرة 25 · Odd Minute 13 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -32,7 +32,7 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "45",
-          "views": "18,405",
+          "views": "18,421",
           "videos": "24"
         },
         {
@@ -54,7 +54,7 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "33",
+          "followers": "34",
           "views": "19,166*",
           "videos": "25"
         },
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "3",
-          "views": "827",
-          "videos": "12"
+          "views": "828",
+          "videos": "13"
         }
       ]
     },
@@ -91,7 +91,7 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,510",
+          "views": "23,525",
           "videos": "25"
         }
       ]
@@ -99,6 +99,13 @@
   ],
   "videosDate": "آخر فيديوهات نزلت — الجمعة 11 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Lighthouse Where Three Men Vanished",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/BE5ear03QBY"
+    },
     {
       "time": "12:25 م",
       "title": "تأثير المتفرج: ليه محدش بيساعد وقت الحاجة؟",
@@ -161,33 +168,26 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/C8qT_cZ6zBg"
-    },
-    {
-      "time": "7:00 م",
-      "title": "عايز تحفظ؟ اقراها بصوت عالي | تأثير الإنتاج",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/mvNq6QfUQMM"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,555",
-      "value": 2555
+      "views": "2,558",
+      "value": 2558
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,983",
-      "value": 1983
+      "views": "1,987",
+      "value": 1987
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,497",
-      "value": 1497
+      "views": "1,498",
+      "value": 1498
     },
     {
       "title": "القطة بتخرخر إزاي؟",
@@ -198,8 +198,8 @@
     {
       "title": "ليه بتخاف من الطيارة أكتر من العربية؟",
       "channel": "فكرة",
-      "views": "1,365",
-      "value": 1365
+      "views": "1,368",
+      "value": 1368
     },
     {
       "title": "أول رقم بتشوفه بيمسك قرارك",
