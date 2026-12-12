@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: السبت 12 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الأحد 13 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "85",
-      "note": "يوتيوب 82 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "86",
+      "note": "يوتيوب 83 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "39,870",
-      "note": "شيفو 18,441 + فكرة 20,600 + Odd Minute 829 (من غير SheFoÕ X: 23,556)"
+      "value": "39,931",
+      "note": "شيفو 18,454 + فكرة 20,648 + Odd Minute 829 (من غير SheFoÕ X: 23,566)"
     },
     {
       "label": "فيديوهات",
-      "value": "62",
-      "note": "شيفو 24 · فكرة 25 · Odd Minute 13 (من غير SheFoÕ X: 25)"
+      "value": "65",
+      "note": "شيفو 26 · فكرة 25 · Odd Minute 14 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "45",
-          "views": "18,441",
-          "videos": "24"
+          "followers": "46",
+          "views": "18,454",
+          "videos": "26"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "3",
-          "likes": "33"
+          "likes": "37"
         },
         {
           "name": "فيسبوك",
@@ -55,7 +55,7 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "20,600",
+          "views": "20,648",
           "videos": "25"
         },
         {
@@ -79,7 +79,7 @@
           "handle": "@OddMinuteChannel",
           "followers": "3",
           "views": "829",
-          "videos": "13"
+          "videos": "14"
         }
       ]
     },
@@ -91,14 +91,35 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,556",
+          "views": "23,566",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الجمعة 11 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — السبت 12 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The CIA's Code Nobody Has Cracked in 36 Years",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/KBnTsjC3Mfc"
+    },
+    {
+      "time": "6:03 م",
+      "title": "الراجل اللي اتشفط من شباك الطيارة... وفضل عايش",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/4V5FQjooXnU"
+    },
+    {
+      "time": "3:08 م",
+      "title": "الراجل اللي قعد 60 ساعة في قاع البحر... وطلع",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/OgZiMiX_0rc"
+    },
     {
       "time": "8:00 م",
       "title": "The Lighthouse Where Three Men Vanished",
@@ -147,47 +168,26 @@
       "channel": "شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/6PPkZnb3QdI"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Radio Signal That Never Came Back",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/vIAZakrVadM"
-    },
-    {
-      "time": "3:00 م",
-      "title": "الخزان اللي غرّق نص بوسطن في عسل أسود | طوفان العسل",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/wYlAm6zwZt8"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Explosion That Left No Crater",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/C8qT_cZ6zBg"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,558",
-      "value": 2558
+      "views": "2,561",
+      "value": 2561
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,989",
-      "value": 1989
+      "views": "1,991",
+      "value": 1991
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,498",
-      "value": 1498
+      "views": "1,505",
+      "value": 1505
     },
     {
       "title": "القطة بتخرخر إزاي؟",
