@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأحد 13 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الاثنين 14 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "86",
-      "note": "يوتيوب 83 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "89",
+      "note": "يوتيوب 86 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "40,141",
-      "note": "شيفو 18,646 + فكرة 20,666 + Odd Minute 829 (من غير SheFoÕ X: 23,589)"
+      "value": "40,331",
+      "note": "شيفو 18,731 + فكرة 20,771 + Odd Minute 829 (من غير SheFoÕ X: 23,594)"
     },
     {
       "label": "فيديوهات",
-      "value": "65",
-      "note": "شيفو 26 · فكرة 25 · Odd Minute 14 (من غير SheFoÕ X: 25)"
+      "value": "68",
+      "note": "شيفو 28 · فكرة 25 · Odd Minute 15 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "46",
-          "views": "18,646",
-          "videos": "26"
+          "followers": "49",
+          "views": "18,731",
+          "videos": "28"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "3",
-          "likes": "37"
+          "likes": "53"
         },
         {
           "name": "فيسبوك",
@@ -55,7 +55,7 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "20,666",
+          "views": "20,771",
           "videos": "25"
         },
         {
@@ -79,7 +79,7 @@
           "handle": "@OddMinuteChannel",
           "followers": "3",
           "views": "829",
-          "videos": "14"
+          "videos": "15"
         }
       ]
     },
@@ -91,14 +91,35 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,589",
+          "views": "23,594",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — السبت 12 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأحد 13 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Hoof Prints Appeared in the Snow and Nobody Knows Who Made Them",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/cuo1dQgFXS0"
+    },
+    {
+      "time": "6:04 م",
+      "title": "حكاية حقيقية عن ألبرت جانتر، سواق أتوبيس",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/dHV1H9YaWUw"
+    },
+    {
+      "time": "3:03 م",
+      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/VTfQFcOF0AQ"
+    },
     {
       "time": "8:00 م",
       "title": "The CIA's Code Nobody Has Cracked in 36 Years",
@@ -147,35 +168,14 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/ZXJFl1-2hlE"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Nine Hikers Ran Out of Their Tent and Never Came Back",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/RXxQj7etR88"
-    },
-    {
-      "time": "7:00 م",
-      "title": "ليه بتحسب الوسيم أذكى؟ | تأثير الهالة",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/ZYlATVD-jEQ"
-    },
-    {
-      "time": "3:00 م",
-      "title": "السفينة اللي محدش عرف إنها قنبلة | انفجار هاليفاكس ١٩١٧",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/6PPkZnb3QdI"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,563",
-      "value": 2563
+      "views": "2,565",
+      "value": 2565
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
@@ -186,8 +186,8 @@
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,505",
-      "value": 1505
+      "views": "1,508",
+      "value": 1508
     },
     {
       "title": "القطة بتخرخر إزاي؟",
@@ -196,16 +196,16 @@
       "value": 1468
     },
     {
+      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
+      "channel": "شيفو",
+      "views": "1,379",
+      "value": 1379
+    },
+    {
       "title": "ليه بتخاف من الطيارة أكتر من العربية؟",
       "channel": "فكرة",
       "views": "1,368",
       "value": 1368
-    },
-    {
-      "title": "أول رقم بتشوفه بيمسك قرارك",
-      "channel": "فكرة",
-      "views": "1,336",
-      "value": 1336
     }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
