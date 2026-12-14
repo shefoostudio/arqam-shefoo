@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الاثنين 14 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الثلاثاء 15 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "90",
-      "note": "يوتيوب 87 · تيك توك 3 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "101",
+      "note": "يوتيوب 97 · تيك توك 4 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "42,398",
-      "note": "شيفو 20,793 + فكرة 20,774 + Odd Minute 831 (من غير SheFoÕ X: 23,613)"
+      "value": "42,815",
+      "note": "شيفو 21,206 + فكرة 20,775 + Odd Minute 834 (من غير SheFoÕ X: 23,633)"
     },
     {
       "label": "فيديوهات",
-      "value": "68",
-      "note": "شيفو 28 · فكرة 25 · Odd Minute 15 (من غير SheFoÕ X: 25)"
+      "value": "73",
+      "note": "شيفو 29 · فكرة 27 · Odd Minute 17 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,14 +31,14 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "50",
-          "views": "20,793",
-          "videos": "28"
+          "followers": "60",
+          "views": "21,206",
+          "videos": "29"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
-          "followers": "3",
+          "followers": "4",
           "likes": "53"
         },
         {
@@ -55,8 +55,8 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "20,774",
-          "videos": "25"
+          "views": "20,775",
+          "videos": "27"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "3",
-          "views": "831",
-          "videos": "15"
+          "views": "834",
+          "videos": "17"
         }
       ]
     },
@@ -91,14 +91,56 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,613",
+          "views": "23,633",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأحد 13 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الاثنين 14 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Hum Only Some People Can Hear",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/W1VuUsX6EQc"
+    },
+    {
+      "time": "7:00 م",
+      "title": "قاعدة 80/20: 20% من شغلك بيعمل 80% من النتيجة",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/IQOp3Ms5U3Y"
+    },
+    {
+      "time": "6:22 م",
+      "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/nbrXi7IEDvA"
+    },
+    {
+      "time": "4:21 م",
+      "title": "Maradona Scored With His Hand and Got Away With It",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/PbXBayXru3Q"
+    },
+    {
+      "time": "3:03 م",
+      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/faRry6b7ZGg"
+    },
+    {
+      "time": "3:00 م",
+      "title": "تقنية بومودورو: 25 دقيقة شغل و5 دقايق راحة",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/qgUfdxtgqcw"
+    },
     {
       "time": "8:00 م",
       "title": "Hoof Prints Appeared in the Snow and Nobody Knows Who Made Them",
@@ -126,86 +168,44 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/KBnTsjC3Mfc"
-    },
-    {
-      "time": "6:03 م",
-      "title": "الراجل اللي اتشفط من شباك الطيارة... وفضل عايش",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/4V5FQjooXnU"
-    },
-    {
-      "time": "3:08 م",
-      "title": "الراجل اللي قعد 60 ساعة في قاع البحر... وطلع",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/OgZiMiX_0rc"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Lighthouse Where Three Men Vanished",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/BE5ear03QBY"
-    },
-    {
-      "time": "12:25 م",
-      "title": "تأثير المتفرج: ليه محدش بيساعد وقت الحاجة؟",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/pMwfLf-QB5U"
-    },
-    {
-      "time": "3:00 م",
-      "title": "قانون باركنسون: الشغل بيتمدد على قد الوقت اللي تديه له",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/wHD1_XgoqMc"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Someone Hijacked Two TV Stations in a Rubber Mask",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/ZXJFl1-2hlE"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,565",
-      "value": 2565
+      "views": "2,568",
+      "value": 2568
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
-      "views": "1,991",
-      "value": 1991
+      "views": "1,992",
+      "value": 1992
+    },
+    {
+      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
+      "channel": "شيفو",
+      "views": "1,585",
+      "value": 1585
+    },
+    {
+      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
+      "channel": "شيفو",
+      "views": "1,516",
+      "value": 1516
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,508",
-      "value": 1508
+      "views": "1,510",
+      "value": 1510
     },
     {
       "title": "القطة بتخرخر إزاي؟",
       "channel": "شيفو",
       "views": "1,468",
       "value": 1468
-    },
-    {
-      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
-      "channel": "شيفو",
-      "views": "1,439",
-      "value": 1439
-    },
-    {
-      "title": "ليه بتخاف من الطيارة أكتر من العربية؟",
-      "channel": "فكرة",
-      "views": "1,368",
-      "value": 1368
     }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
