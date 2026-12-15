@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الثلاثاء 15 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الأربعاء 16 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "104",
-      "note": "يوتيوب 100 · تيك توك 4 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "110",
+      "note": "يوتيوب 106 · تيك توك 4 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "46,677",
-      "note": "شيفو 24,596 + فكرة 21,163 + Odd Minute 918 (من غير SheFoÕ X: 23,656)"
+      "value": "47,511",
+      "note": "شيفو 25,223 + فكرة 21,289 + Odd Minute 999 (من غير SheFoÕ X: 23,688)"
     },
     {
       "label": "فيديوهات",
-      "value": "73",
-      "note": "شيفو 29 · فكرة 27 · Odd Minute 17 (من غير SheFoÕ X: 25)"
+      "value": "76",
+      "note": "شيفو 30 · فكرة 28 · Odd Minute 18 (من غير SheFoÕ X: 25)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "61",
-          "views": "24,596",
-          "videos": "29"
+          "followers": "67",
+          "views": "25,223",
+          "videos": "30"
         },
         {
           "name": "تيك توك",
@@ -55,8 +55,8 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "21,163",
-          "videos": "27"
+          "views": "21,289",
+          "videos": "28"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "5",
-          "views": "918",
-          "videos": "17"
+          "views": "999",
+          "videos": "18"
         }
       ]
     },
@@ -91,14 +91,35 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,656",
+          "views": "23,688",
           "videos": "25"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الاثنين 14 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 15 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Two Men Died on a Hill Wearing Lead Masks",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/0yurEbrsvZQ"
+    },
+    {
+      "time": "4:07 م",
+      "title": "حارس مرمى واحد بس في التاريخ خد الكرة الذهبية",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/-f4iNZ2qRmU"
+    },
+    {
+      "time": "3:55 م",
+      "title": "مبدأ باركنسون: الشغل بيتمدد على قد الوقت اللي تديه له",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/XFzMHMpaFT4"
+    },
     {
       "time": "8:00 م",
       "title": "The Hum Only Some People Can Hear",
@@ -147,27 +168,6 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/cuo1dQgFXS0"
-    },
-    {
-      "time": "6:04 م",
-      "title": "حكاية حقيقية عن ألبرت جانتر، سواق أتوبيس",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/dHV1H9YaWUw"
-    },
-    {
-      "time": "3:03 م",
-      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/VTfQFcOF0AQ"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The CIA's Code Nobody Has Cracked in 36 Years",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/KBnTsjC3Mfc"
     }
   ],
   "top": [
@@ -178,34 +178,34 @@
       "value": 2568
     },
     {
+      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
+      "channel": "شيفو",
+      "views": "2,086",
+      "value": 2086
+    },
+    {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
       "channel": "شيفو",
       "views": "1,992",
       "value": 1992
     },
     {
-      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
+      "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
       "channel": "شيفو",
-      "views": "1,720",
-      "value": 1720
+      "views": "1,840",
+      "value": 1840
     },
     {
       "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
       "channel": "شيفو",
-      "views": "1,601",
-      "value": 1601
+      "views": "1,655",
+      "value": 1655
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
       "channel": "شيفو",
-      "views": "1,510",
-      "value": 1510
-    },
-    {
-      "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
-      "channel": "شيفو",
-      "views": "1,490",
-      "value": 1490
+      "views": "1,511",
+      "value": 1511
     }
   ],
   "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
