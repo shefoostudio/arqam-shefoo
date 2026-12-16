@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأربعاء 16 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الخميس 17 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "112",
-      "note": "يوتيوب 107 · تيك توك 5 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "116",
+      "note": "يوتيوب 111 · تيك توك 5 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "49,791",
-      "note": "شيفو 26,864 + فكرة 21,856 + Odd Minute 1,071 (من غير SheFoÕ X: 23,705)"
+      "value": "50,166",
+      "note": "شيفو 27,011 + فكرة 22,041 + Odd Minute 1,114 (من غير SheFoÕ X: 23,719)"
     },
     {
       "label": "فيديوهات",
-      "value": "76",
-      "note": "شيفو 30 · فكرة 28 · Odd Minute 18 (من غير SheFoÕ X: 25)"
+      "value": "80",
+      "note": "شيفو 32 · فكرة 29 · Odd Minute 19 (من غير SheFoÕ X: 26)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "67",
-          "views": "26,864",
-          "videos": "30"
+          "followers": "70",
+          "views": "27,011",
+          "videos": "32"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "5",
-          "likes": "53"
+          "likes": "59"
         },
         {
           "name": "فيسبوك",
@@ -55,8 +55,8 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "21,856",
-          "videos": "28"
+          "views": "22,041",
+          "videos": "29"
         },
         {
           "name": "تيك توك",
@@ -77,9 +77,9 @@
         {
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
-          "followers": "6",
-          "views": "1,071",
-          "videos": "18"
+          "followers": "7",
+          "views": "1,114",
+          "videos": "19"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,705",
-          "videos": "25"
+          "views": "23,719",
+          "videos": "26"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 15 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأربعاء 16 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Someone Left Roses on Poe's Grave for Decades and Nobody Knows Who",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/4LrVE84nfto"
+    },
+    {
+      "time": "6:00 م",
+      "title": "قرية كاملة بقت تنام واقفة… والحكومة عرفت السبب",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/sVFFWKUIRZw"
+    },
+    {
+      "time": "5:05 م",
+      "title": "اللاعب دا كان هيبقى أعظم لاعب في التاريخ",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/FTHGk5F5NZg"
+    },
+    {
+      "time": "4:10 م",
+      "title": "ليه الباب بيلسعك في الشتاء؟ ⚡ الشحنة الكهربائية",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/5lkg7d5iiK0"
+    },
     {
       "time": "8:00 م",
       "title": "Two Men Died on a Hill Wearing Lead Masks",
@@ -140,48 +168,20 @@
       "channel": "شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/nbrXi7IEDvA"
-    },
-    {
-      "time": "4:21 م",
-      "title": "Maradona Scored With His Hand and Got Away With It",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/PbXBayXru3Q"
-    },
-    {
-      "time": "3:03 م",
-      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/faRry6b7ZGg"
-    },
-    {
-      "time": "3:00 م",
-      "title": "تقنية بومودورو: 25 دقيقة شغل و5 دقايق راحة",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/qgUfdxtgqcw"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Hoof Prints Appeared in the Snow and Nobody Knows Who Made Them",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/cuo1dQgFXS0"
     }
   ],
   "top": [
     {
       "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
       "channel": "شيفو",
-      "views": "2,568",
-      "value": 2568
+      "views": "2,569",
+      "value": 2569
     },
     {
       "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
       "channel": "شيفو",
-      "views": "2,187",
-      "value": 2187
+      "views": "2,220",
+      "value": 2220
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
@@ -192,14 +192,14 @@
     {
       "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
       "channel": "شيفو",
-      "views": "1,860",
-      "value": 1860
+      "views": "1,896",
+      "value": 1896
     },
     {
       "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
       "channel": "شيفو",
-      "views": "1,673",
-      "value": 1673
+      "views": "1,722",
+      "value": 1722
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
