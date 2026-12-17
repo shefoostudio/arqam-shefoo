@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الخميس 17 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الجمعة 18 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "117",
-      "note": "يوتيوب 111 · تيك توك 6 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "121",
+      "note": "يوتيوب 115 · تيك توك 6 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "52,451",
-      "note": "شيفو 28,874 + فكرة 22,349 + Odd Minute 1,228 (من غير SheFoÕ X: 23,915)"
+      "value": "52,888",
+      "note": "شيفو 29,249 + فكرة 22,407 + Odd Minute 1,232 (من غير SheFoÕ X: 23,966)"
     },
     {
       "label": "فيديوهات",
-      "value": "80",
-      "note": "شيفو 32 · فكرة 29 · Odd Minute 19 (من غير SheFoÕ X: 26)"
+      "value": "84",
+      "note": "شيفو 34 · فكرة 30 · Odd Minute 20 (من غير SheFoÕ X: 27)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "70",
-          "views": "28,874",
-          "videos": "32"
+          "followers": "74",
+          "views": "29,249",
+          "videos": "34"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "6",
-          "likes": "60"
+          "likes": "68"
         },
         {
           "name": "فيسبوك",
@@ -55,8 +55,8 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "34",
-          "views": "22,349",
-          "videos": "29"
+          "views": "22,407",
+          "videos": "30"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,228",
-          "videos": "19"
+          "views": "1,232",
+          "videos": "20"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "23,915",
+          "views": "23,966",
           "videos": "27"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأربعاء 16 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الخميس 17 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Book Nobody Can Read",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/ZVygCwad7G8"
+    },
+    {
+      "time": "7:00 م",
+      "title": "هبوط الضغط الوقوفي: ليه بتدوخ لما تقوم",
+      "channel": "فكرة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/Ot9P_NbL9dU"
+    },
+    {
+      "time": "6:00 م",
+      "title": "الراجل اللي سابوه يموت في الغابة… فزحف",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/LbJd6jBfuT8"
+    },
+    {
+      "time": "4:00 م",
+      "title": "الراجل اللي مفيش دفاع في العالم عرف يوقفه",
+      "channel": "شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/jHdKwCL2ttE"
+    },
     {
       "time": "8:00 م",
       "title": "Someone Left Roses on Poe's Grave for Decades and Nobody Knows Who",
@@ -140,34 +168,6 @@
       "channel": "شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/-f4iNZ2qRmU"
-    },
-    {
-      "time": "3:55 م",
-      "title": "مبدأ باركنسون: الشغل بيتمدد على قد الوقت اللي تديه له",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/XFzMHMpaFT4"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Hum Only Some People Can Hear",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/W1VuUsX6EQc"
-    },
-    {
-      "time": "7:00 م",
-      "title": "قاعدة 80/20: 20% من شغلك بيعمل 80% من النتيجة",
-      "channel": "فكرة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/IQOp3Ms5U3Y"
-    },
-    {
-      "time": "6:22 م",
-      "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
-      "channel": "شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/nbrXi7IEDvA"
     }
   ],
   "top": [
@@ -180,8 +180,8 @@
     {
       "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
       "channel": "شيفو",
-      "views": "2,238",
-      "value": 2238
+      "views": "2,266",
+      "value": 2266
     },
     {
       "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
@@ -192,14 +192,14 @@
     {
       "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
       "channel": "شيفو",
-      "views": "1,909",
-      "value": 1909
+      "views": "1,930",
+      "value": 1930
     },
     {
       "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
       "channel": "شيفو",
-      "views": "1,744",
-      "value": 1744
+      "views": "1,766",
+      "value": 1766
     },
     {
       "title": "الراجل اللي باع وقته… وندم",
