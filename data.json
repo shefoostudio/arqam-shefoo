@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: السبت 19 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الأحد 20 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "130",
-      "note": "يوتيوب 120 · تيك توك 10 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "135",
+      "note": "يوتيوب 122 · تيك توك 13 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "55,060",
-      "note": "شيفو 31,367 + فكرة 22,452 + Odd Minute 1,241 (من غير SheFoÕ X: 25,048)"
+      "value": "56,502",
+      "note": "شيفو 32,420 + فكرة 22,836 + Odd Minute 1,246 (من غير SheFoÕ X: 25,509)"
     },
     {
       "label": "فيديوهات",
-      "value": "89",
-      "note": "شيفو 36 · فكرة 32 · Odd Minute 21 (من غير SheFoÕ X: 28)"
+      "value": "93",
+      "note": "شيفو 37 · فكرة 34 · Odd Minute 22 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "78",
-          "views": "31,367",
-          "videos": "36"
+          "followers": "79",
+          "views": "32,420",
+          "videos": "37"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
-          "followers": "9",
-          "likes": "96"
+          "followers": "12",
+          "likes": "99"
         },
         {
           "name": "فيسبوك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "35",
-          "views": "22,452",
-          "videos": "32"
+          "followers": "36",
+          "views": "22,836",
+          "videos": "34"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,241",
-          "videos": "21"
+          "views": "1,246",
+          "videos": "22"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "25,048",
+          "views": "25,509",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الجمعة 18 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — السبت 19 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Six People Were Killed on a Farm and the Killer Stayed",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/uKXqCpZajm0"
+    },
+    {
+      "time": "7:00 م",
+      "title": "ليه ريحة المطر ليها ريحة مميزة؟ (البتروكور)",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/aeOV06VGdh8"
+    },
+    {
+      "time": "6:00 م",
+      "title": "رمى زجاجة في المحيط… والرد وصله بعد ٥٠ سنة",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/0FgJLwAuNwU"
+    },
+    {
+      "time": "4:00 م",
+      "title": "المنبه بيرن وانت مش قادر تفتح عينك؟ ده اسمه خمول النوم",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/7DjhTNaV-FQ"
+    },
     {
       "time": "8:00 م",
       "title": "A Woman Was Found Burned and No One Knows How",
@@ -140,34 +168,6 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/ZVygCwad7G8"
-    },
-    {
-      "time": "7:00 م",
-      "title": "هبوط الضغط الوقوفي: ليه بتدوخ لما تقوم",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/Ot9P_NbL9dU"
-    },
-    {
-      "time": "6:00 م",
-      "title": "الراجل اللي سابوه يموت في الغابة… فزحف",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/LbJd6jBfuT8"
-    },
-    {
-      "time": "4:00 م",
-      "title": "الراجل اللي مفيش دفاع في العالم عرف يوقفه",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/jHdKwCL2ttE"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Someone Left Roses on Poe's Grave for Decades and Nobody Knows Who",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/4LrVE84nfto"
     }
   ],
   "top": [
