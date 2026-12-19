@@ -1,15 +1,15 @@
 {
-  "updated": "آخر تحديث: السبت 19 ديسمبر، 12:45 ص",
+  "updated": "آخر تحديث: السبت 19 ديسمبر، 12:45 م",
   "stats": [
     {
       "label": "متابعين",
-      "value": "128",
-      "note": "يوتيوب 118 · تيك توك 10 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "130",
+      "note": "يوتيوب 120 · تيك توك 10 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "55,006",
-      "note": "شيفو 31,331 + فكرة 22,436 + Odd Minute 1,239 (من غير SheFoÕ X: 24,989)"
+      "value": "55,060",
+      "note": "شيفو 31,367 + فكرة 22,452 + Odd Minute 1,241 (من غير SheFoÕ X: 25,048)"
     },
     {
       "label": "فيديوهات",
@@ -31,15 +31,15 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "77",
-          "views": "31,331",
+          "followers": "78",
+          "views": "31,367",
           "videos": "36"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "9",
-          "likes": "88"
+          "likes": "96"
         },
         {
           "name": "فيسبوك",
@@ -54,15 +54,15 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "34",
-          "views": "22,436",
+          "followers": "35",
+          "views": "22,452",
           "videos": "32"
         },
         {
           "name": "تيك توك",
           "handle": "@minuteidea.1",
           "followers": "1",
-          "likes": "0"
+          "likes": "7"
         },
         {
           "name": "فيسبوك",
@@ -78,7 +78,7 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,239",
+          "views": "1,241",
           "videos": "21"
         }
       ]
@@ -91,7 +91,7 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "24,989",
+          "views": "25,048",
           "videos": "28"
         }
       ]
