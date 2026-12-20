@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأحد 20 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الاثنين 21 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "135",
-      "note": "يوتيوب 122 · تيك توك 13 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "137",
+      "note": "يوتيوب 123 · تيك توك 14 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "57,487",
-      "note": "شيفو 32,522 + فكرة 23,708 + Odd Minute 1,257 (من غير SheFoÕ X: 25,726)"
+      "value": "57,895",
+      "note": "شيفو 32,604 + فكرة 24,024 + Odd Minute 1,267 (من غير SheFoÕ X: 25,852)"
     },
     {
       "label": "فيديوهات",
-      "value": "93",
-      "note": "شيفو 37 · فكرة 34 · Odd Minute 22 (من غير SheFoÕ X: 28)"
+      "value": "97",
+      "note": "شيفو 39 · فكرة 35 · Odd Minute 23 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -32,14 +32,14 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "79",
-          "views": "32,522",
-          "videos": "37"
+          "views": "32,604",
+          "videos": "39"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
-          "followers": "12",
-          "likes": "99"
+          "followers": "13",
+          "likes": "102"
         },
         {
           "name": "فيسبوك",
@@ -54,15 +54,15 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "36",
-          "views": "23,708",
-          "videos": "34"
+          "followers": "37",
+          "views": "24,024",
+          "videos": "35"
         },
         {
           "name": "تيك توك",
           "handle": "@minuteidea.1",
           "followers": "1",
-          "likes": "7"
+          "likes": "8"
         },
         {
           "name": "فيسبوك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,257",
-          "videos": "22"
+          "views": "1,267",
+          "videos": "23"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "25,726",
+          "views": "25,852",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — السبت 19 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأحد 20 ديسمبر",
   "videos": [
+    {
+      "time": "8:53 م",
+      "title": "الزبالة الإلكترونية: التليفون القديم اللي في درجك منجم",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/q1vVoBMLsFU"
+    },
+    {
+      "time": "8:50 م",
+      "title": "باجيو ضيّع كأس العالم ووقف لوحده… الرجل الذي مات واقفًا",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/E2gQGuc1eZ8"
+    },
+    {
+      "time": "8:00 م",
+      "title": "Five Men Drove to a Game and Only Four Were Found",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/B4Octh10t_4"
+    },
+    {
+      "time": "6:00 م",
+      "title": "ساب كل ثروته للست اللي تخلف أكبر عدد عيال… وسباق اللقلق",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/DYEzVGteQsM"
+    },
     {
       "time": "8:00 م",
       "title": "Six People Were Killed on a Farm and the Killer Stayed",
@@ -140,34 +168,6 @@
       "channel": "فكرة في دقيقة",
       "status": "منشور",
       "url": "https://youtube.com/shorts/7ichMq21Ep4"
-    },
-    {
-      "time": "6:00 م",
-      "title": "٣٢ سنة لوحده في جزيرة… ولما رجع للحياة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/QrKD9US7kJc"
-    },
-    {
-      "time": "4:00 م",
-      "title": "جمجمته اتكسرت في أول دقيقة… ورجع المرمى",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/xskOC4xvrcA"
-    },
-    {
-      "time": "4:00 م",
-      "title": "بتفتكر الأغنية كلمة بكلمة… وتنسى اسم الحاجة",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/s_XxBAbzKlU"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Book Nobody Can Read",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/ZVygCwad7G8"
     }
   ],
   "top": [
