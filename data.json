@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الثلاثاء 22 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الأربعاء 23 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "161",
-      "note": "يوتيوب 145 · تيك توك 16 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "value": "162",
+      "note": "يوتيوب 146 · تيك توك 16 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "61,485",
-      "note": "شيفو 34,742 + فكرة 25,462 + Odd Minute 1,281 (من غير SheFoÕ X: 26,065)"
+      "value": "61,861",
+      "note": "شيفو 35,090 + فكرة 25,490 + Odd Minute 1,281 (من غير SheFoÕ X: 26,082)"
     },
     {
       "label": "فيديوهات",
-      "value": "100",
-      "note": "شيفو 41 · فكرة 35 · Odd Minute 24 (من غير SheFoÕ X: 28)"
+      "value": "103",
+      "note": "شيفو 42 · فكرة 36 · Odd Minute 25 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -32,14 +32,14 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "100",
-          "views": "34,742",
-          "videos": "41"
+          "views": "35,090",
+          "videos": "42"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "15",
-          "likes": "111"
+          "likes": "112"
         },
         {
           "name": "فيسبوك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "38",
-          "views": "25,462",
-          "videos": "35"
+          "followers": "39",
+          "views": "25,490",
+          "videos": "36"
         },
         {
           "name": "تيك توك",
@@ -79,7 +79,7 @@
           "handle": "@OddMinuteChannel",
           "followers": "7",
           "views": "1,281",
-          "videos": "24"
+          "videos": "25"
         }
       ]
     },
@@ -91,14 +91,35 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.89 ألف",
-          "views": "26,065",
+          "views": "26,082",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الاثنين 21 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الثلاثاء 22 ديسمبر",
   "videos": [
+    {
+      "time": "8:52 م",
+      "title": "١٤٩ مقابل صفر — الماتش اللي الفريق سجّل فيه كل الأهداف",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/7Mj9d1qNOik"
+    },
+    {
+      "time": "8:00 م",
+      "title": "Someone Knew Every Secret in This Town",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/RqGTONMMF0c"
+    },
+    {
+      "time": "4:00 م",
+      "title": "ليه بتتثاوب لما حد بيتتثاوب قدامك؟ ده اسمه عدوى التثاؤب",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/q5EZYJgvo50"
+    },
     {
       "time": "8:00 م",
       "title": "Five Children Vanished in a Fire and Were Never Found",
@@ -147,27 +168,6 @@
       "channel": "SheFoÕ · شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/DYEzVGteQsM"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Six People Were Killed on a Farm and the Killer Stayed",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/uKXqCpZajm0"
-    },
-    {
-      "time": "7:00 م",
-      "title": "ليه ريحة المطر ليها ريحة مميزة؟ (البتروكور)",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/aeOV06VGdh8"
-    },
-    {
-      "time": "6:00 م",
-      "title": "رمى زجاجة في المحيط… والرد وصله بعد ٥٠ سنة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/0FgJLwAuNwU"
     }
   ],
   "top": [
