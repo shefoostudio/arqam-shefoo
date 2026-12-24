@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الخميس 24 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الجمعة 25 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
       "value": "171",
-      "note": "يوتيوب 154 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.89 ألف)"
+      "note": "يوتيوب 154 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "64,017",
-      "note": "شيفو 35,903 + فكرة 26,828 + Odd Minute 1,286 (من غير SheFoÕ X: 26,128)"
+      "value": "65,023",
+      "note": "شيفو 36,065 + فكرة 27,659 + Odd Minute 1,299 (من غير SheFoÕ X: 26,141)"
     },
     {
       "label": "فيديوهات",
-      "value": "108",
-      "note": "شيفو 44 · فكرة 37 · Odd Minute 27 (من غير SheFoÕ X: 28)"
+      "value": "111",
+      "note": "شيفو 46 · فكرة 37 · Odd Minute 28 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -32,8 +32,8 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "104",
-          "views": "35,903",
-          "videos": "44"
+          "views": "36,065",
+          "videos": "46"
         },
         {
           "name": "تيك توك",
@@ -55,7 +55,7 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "43",
-          "views": "26,828",
+          "views": "27,659",
           "videos": "37"
         },
         {
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,286",
-          "videos": "27"
+          "views": "1,299",
+          "videos": "28"
         }
       ]
     },
@@ -90,15 +90,36 @@
         {
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
-          "followers": "3.89 ألف",
-          "views": "26,128",
+          "followers": "3.9 ألف",
+          "views": "26,141",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأربعاء 23 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الخميس 24 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Beirut Blast Indictment Accuses More Than 50 Former Officials",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/FS0OHcb0bTA"
+    },
+    {
+      "time": "6:00 م",
+      "title": "زيدان ٢٠٠٦ — نطحة واحدة ضيّعت الكاس",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/L-QCpYzI5Dg"
+    },
+    {
+      "time": "4:00 م",
+      "title": "هدنة الكريسماس ١٩١٤ — الليلة اللي وقف فيها القتال | حكاية",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/Psd9ZHQAH9c"
+    },
     {
       "time": "8:00 م",
       "title": "Beef Tallow Is Being Sold as the Only Moisturizer You Need",
@@ -147,27 +168,6 @@
       "channel": "Odd Minute",
       "status": "منشور",
       "url": "https://youtube.com/shorts/RqGTONMMF0c"
-    },
-    {
-      "time": "4:00 م",
-      "title": "ليه بتتثاوب لما حد بيتتثاوب قدامك؟ ده اسمه عدوى التثاؤب",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/q5EZYJgvo50"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Five Children Vanished in a Fire and Were Never Found",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/pJN16EoG3S4"
-    },
-    {
-      "time": "6:00 م",
-      "title": "٦٤ سنة والنار شغالة تحت سنتراليا… وساكن واحد بس فضل فيه",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/O34r8dPHxCI"
     }
   ],
   "top": [
