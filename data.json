@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الجمعة 25 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: السبت 26 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "172",
-      "note": "يوتيوب 154 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+      "value": "177",
+      "note": "يوتيوب 159 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "65,581",
-      "note": "شيفو 36,404 + فكرة 27,862 + Odd Minute 1,315 (من غير SheFoÕ X: 26,169)"
+      "value": "65,824",
+      "note": "شيفو 36,639 + فكرة 27,867 + Odd Minute 1,318 (من غير SheFoÕ X: 26,174)"
     },
     {
       "label": "فيديوهات",
-      "value": "111",
-      "note": "شيفو 46 · فكرة 37 · Odd Minute 28 (من غير SheFoÕ X: 28)"
+      "value": "115",
+      "note": "شيفو 48 · فكرة 38 · Odd Minute 29 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "104",
-          "views": "36,404",
-          "videos": "46"
+          "followers": "107",
+          "views": "36,639",
+          "videos": "48"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "43",
-          "views": "27,862",
-          "videos": "37"
+          "followers": "45",
+          "views": "27,867",
+          "videos": "38"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,315",
-          "videos": "28"
+          "views": "1,318",
+          "videos": "29"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.9 ألف",
-          "views": "26,169",
+          "views": "26,174",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الخميس 24 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الجمعة 25 ديسمبر",
   "videos": [
+    {
+      "time": "6:00 م",
+      "title": "بابا نويل الأحمر — الحكاية بدأت كسلاح حرب | حكايات غريبة",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/4cwvvCRfqPc"
+    },
+    {
+      "time": "3:00 م",
+      "title": "إيد واحدة منعت غانا من نصف النهائي | حكايات غريبة #شيفو",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/hV6RnWHSbCg"
+    },
+    {
+      "time": "8:00 م",
+      "title": "You Are Using Half the Sunscreen You Need",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/nRy0NJ65cag"
+    },
+    {
+      "time": "8:00 م",
+      "title": "بتسيبه على الشاحن طول الليل؟ | فكرة في دقيقة",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/u018ZFQ1Miw"
+    },
     {
       "time": "8:00 م",
       "title": "Beirut Blast Indictment Accuses More Than 50 Former Officials",
@@ -140,34 +168,6 @@
       "channel": "SheFoÕ · شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/B-vyWOgauPs"
-    },
-    {
-      "time": "4:00 م",
-      "title": "الراجل اللي أنقذ ٦٦٩ طفل… من غير ما يحكي لحد لمدة ٥٠ سنة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/Y-sjh1e3xGo"
-    },
-    {
-      "time": "4:00 م",
-      "title": "ليه صوتك بيبان غريب لما تسمعه في تسجيل؟",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/BNsF-UBQ3mk"
-    },
-    {
-      "time": "8:52 م",
-      "title": "فريق خسر ١٤٩ / صفر — الماتش اللي الفريق سجّل فيه كل الأهداف",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/7Mj9d1qNOik"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Someone Knew Every Secret in This Town",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/RqGTONMMF0c"
     }
   ],
   "top": [
