@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: السبت 26 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: السبت 26 ديسمبر، 9:45 م",
   "stats": [
     {
       "label": "متابعين",
-      "value": "178",
-      "note": "يوتيوب 160 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+      "value": "180",
+      "note": "يوتيوب 162 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "67,062",
-      "note": "شيفو 37,112 + فكرة 28,632 + Odd Minute 1,318 (من غير SheFoÕ X: 26,198)"
+      "value": "67,386",
+      "note": "شيفو 37,232 + فكرة 28,835 + Odd Minute 1,319 (من غير SheFoÕ X: 26,203)"
     },
     {
       "label": "فيديوهات",
-      "value": "115",
-      "note": "شيفو 48 · فكرة 38 · Odd Minute 29 (من غير SheFoÕ X: 28)"
+      "value": "119",
+      "note": "شيفو 50 · فكرة 39 · Odd Minute 30 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -31,9 +31,9 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "108",
-          "views": "37,112",
-          "videos": "48"
+          "followers": "109",
+          "views": "37,232",
+          "videos": "50"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "45",
-          "views": "28,632",
-          "videos": "38"
+          "followers": "46",
+          "views": "28,835",
+          "videos": "39"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,318",
-          "videos": "29"
+          "views": "1,319",
+          "videos": "30"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.9 ألف",
-          "views": "26,198",
+          "views": "26,203",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الجمعة 25 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — السبت 26 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "A 3.7-Billion-Year-Old Piece of Africa Is Starting to Split",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/2oohtDVosAs"
+    },
+    {
+      "time": "7:00 م",
+      "title": "الراجل اللي بنى قصر من الزجاجات المكسورة | حكايات غريبة",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/3ytnEvAY63I"
+    },
+    {
+      "time": "5:00 م",
+      "title": "إيد الله — مارادونا وهدف القرن في نفس الماتش | حكايات غريبة",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/yf4Y4ceuYk8"
+    },
+    {
+      "time": "5:00 م",
+      "title": "المايكروويف بيسرّب إشعاع؟",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/nIrQc_nFaUE"
+    },
     {
       "time": "6:00 م",
       "title": "بابا نويل الأحمر — الحكاية بدأت كسلاح حرب | حكايات غريبة",
@@ -140,34 +168,6 @@
       "channel": "SheFoÕ · شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/L-QCpYzI5Dg"
-    },
-    {
-      "time": "4:00 م",
-      "title": "هدنة الكريسماس ١٩١٤ — الليلة اللي وقف فيها القتال | حكاية",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/Psd9ZHQAH9c"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Beef Tallow Is Being Sold as the Only Moisturizer You Need",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/FH-CiIl1j9w"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Six Tonnes of Amber Vanished Without a Trace",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/DYXZAiQ5ZWg"
-    },
-    {
-      "time": "6:00 م",
-      "title": "من شوارع مونروفيا لكرسي الرئاسة… اللاعب اللي عمره ما لعب",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/B-vyWOgauPs"
     }
   ],
   "top": [
