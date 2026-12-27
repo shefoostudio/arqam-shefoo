@@ -1,5 +1,5 @@
 {
-  "updated": "آخر تحديث: الأحد 27 ديسمبر، 12:45 ص",
+  "updated": "آخر تحديث: الأحد 27 ديسمبر، 12:45 م",
   "stats": [
     {
       "label": "متابعين",
@@ -8,8 +8,8 @@
     },
     {
       "label": "مشاهدات",
-      "value": "67,386",
-      "note": "شيفو 37,232 + فكرة 28,835 + Odd Minute 1,319 (من غير SheFoÕ X: 26,203)"
+      "value": "67,659",
+      "note": "شيفو 37,415 + فكرة 28,888 + Odd Minute 1,356 (من غير SheFoÕ X: 26,236)"
     },
     {
       "label": "فيديوهات",
@@ -32,14 +32,14 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "109",
-          "views": "37,232",
+          "views": "37,415",
           "videos": "50"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
           "followers": "17",
-          "likes": "118"
+          "likes": "119"
         },
         {
           "name": "فيسبوك",
@@ -55,7 +55,7 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "46",
-          "views": "28,835",
+          "views": "28,888",
           "videos": "39"
         },
         {
@@ -78,7 +78,7 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "7",
-          "views": "1,319",
+          "views": "1,356",
           "videos": "30"
         }
       ]
@@ -91,7 +91,7 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.9 ألف",
-          "views": "26,203",
+          "views": "26,236",
           "videos": "28"
         }
       ]
