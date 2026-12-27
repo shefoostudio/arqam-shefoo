@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الأحد 27 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الاثنين 28 ديسمبر، 12:45 ص",
   "stats": [
     {
       "label": "متابعين",
-      "value": "180",
-      "note": "يوتيوب 162 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+      "value": "182",
+      "note": "يوتيوب 164 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "67,659",
-      "note": "شيفو 37,415 + فكرة 28,888 + Odd Minute 1,356 (من غير SheFoÕ X: 26,236)"
+      "value": "67,786",
+      "note": "شيفو 37,454 + فكرة 28,967 + Odd Minute 1,365 (من غير SheFoÕ X: 26,245)"
     },
     {
       "label": "فيديوهات",
-      "value": "119",
-      "note": "شيفو 50 · فكرة 39 · Odd Minute 30 (من غير SheFoÕ X: 28)"
+      "value": "123",
+      "note": "شيفو 52 · فكرة 40 · Odd Minute 31 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -32,8 +32,8 @@
           "name": "يوتيوب",
           "handle": "@She_foO",
           "followers": "109",
-          "views": "37,415",
-          "videos": "50"
+          "views": "37,454",
+          "videos": "52"
         },
         {
           "name": "تيك توك",
@@ -54,9 +54,9 @@
         {
           "name": "يوتيوب",
           "handle": "@minuteidea1",
-          "followers": "46",
-          "views": "28,888",
-          "videos": "39"
+          "followers": "47",
+          "views": "28,967",
+          "videos": "40"
         },
         {
           "name": "تيك توك",
@@ -77,9 +77,9 @@
         {
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
-          "followers": "7",
-          "views": "1,356",
-          "videos": "30"
+          "followers": "8",
+          "views": "1,365",
+          "videos": "31"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.9 ألف",
-          "views": "26,236",
+          "views": "26,245",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — السبت 26 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الأحد 27 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "The Hand of God: Maradona's Perfect Cheat",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/lT0PRdiAuG0"
+    },
+    {
+      "time": "8:00 م",
+      "title": "الأرز مش بينشّف الموبايل… وده اللي بيقتله فعلًا",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/oB_vomb4wek"
+    },
+    {
+      "time": "7:00 م",
+      "title": "تونجوسكا: ٨٠ مليون شجرة اتقلعت في ليلة… ومحدش عرف إيه السبب",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/EGD5F-AaRLw"
+    },
+    {
+      "time": "5:00 م",
+      "title": "البرازيل اللي اتكسرت في نص ساعة",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/j3kuKztONhY"
+    },
     {
       "time": "8:00 م",
       "title": "A 3.7-Billion-Year-Old Piece of Africa Is Starting to Split",
@@ -140,34 +168,6 @@
       "channel": "SheFoÕ · شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/hV6RnWHSbCg"
-    },
-    {
-      "time": "8:00 م",
-      "title": "You Are Using Half the Sunscreen You Need",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/nRy0NJ65cag"
-    },
-    {
-      "time": "8:00 م",
-      "title": "بتسيبه على الشاحن طول الليل؟ | فكرة في دقيقة",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/u018ZFQ1Miw"
-    },
-    {
-      "time": "8:00 م",
-      "title": "Beirut Blast Indictment Accuses More Than 50 Former Officials",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/FS0OHcb0bTA"
-    },
-    {
-      "time": "6:00 م",
-      "title": "زيدان ٢٠٠٦ — نطحة واحدة ضيّعت الكاس",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/L-QCpYzI5Dg"
     }
   ],
   "top": [
