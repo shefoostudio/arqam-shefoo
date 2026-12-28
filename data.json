@@ -1,212 +1,212 @@
 {
-  "updated": "آخر تحديث: الاثنين 28 ديسمبر، 9:45 م",
-  "stats": [
-    {
-      "label": "متابعين",
-      "value": "182",
-      "note": "يوتيوب 165 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
-    },
-    {
-      "label": "مشاهدات",
-      "value": "69,948",
-      "note": "شيفو 37,849 + فكرة 29,943 + Odd Minute 2,156 (من غير SheFoÕ X: 26,264)"
-    },
-    {
-      "label": "فيديوهات",
-      "value": "127",
-      "note": "شيفو 54 · فكرة 41 · Odd Minute 32 (من غير SheFoÕ X: 28)"
-    },
-    {
-      "label": "لايكات",
-      "value": "لسه",
-      "note": "محتاجة حساب الاستوديو",
-      "empty": true
-    }
-  ],
-  "channels": [
-    {
-      "name": "SheFoÕ · شيفو",
-      "tag": "حكايات غريبة وكورة",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@She_foO",
-          "followers": "110",
-          "views": "37,849",
-          "videos": "54"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@she_foo_",
-          "followers": "16",
-          "likes": "119"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
-      ]
-    },
-    {
-      "name": "فكرة في دقيقة",
-      "tag": "معلومة في دقيقة",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@minuteidea1",
-          "followers": "47",
-          "views": "29,943",
-          "videos": "41"
-        },
-        {
-          "name": "تيك توك",
-          "handle": "@minuteidea.1",
-          "followers": "1",
-          "likes": "8"
-        },
-        {
-          "name": "فيسبوك",
-          "pending": true
-        }
-      ]
-    },
-    {
-      "name": "Odd Minute",
-      "tag": "حكايات غريبة بالإنجليزي",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@OddMinuteChannel",
-          "followers": "8",
-          "views": "2,156",
-          "videos": "32"
-        }
-      ]
-    },
-    {
-      "name": "SheFoÕ X",
-      "tag": "قناة eFootball",
-      "platforms": [
-        {
-          "name": "يوتيوب",
-          "handle": "@SheFoÕ_X",
-          "followers": "3.9 ألف",
-          "views": "26,264",
-          "videos": "28"
-        }
-      ]
-    }
-  ],
-  "videosDate": "آخر فيديوهات نزلت — الاثنين 28 ديسمبر",
-  "videos": [
-    {
-      "time": "8:00 م",
-      "title": "Jesse Owens: Four Golds in Hitler's Stadium",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/sMAQn0bXH1E"
-    },
-    {
-      "time": "8:00 م",
-      "title": "الشاي باللبن بيقلل الحديد؟",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/SVHa_Cgf1fQ"
-    },
-    {
-      "time": "7:00 م",
-      "title": "الموجة اللي طلعت ٥٢٤ متر… وواحد بس شافها",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/m7eQ6TxtAZw"
-    },
-    {
-      "time": "5:00 م",
-      "title": "اليوم اللي سكت فيه ٢٠٠ ألف برازيلي",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/pUnzPYMMFBY"
-    },
-    {
-      "time": "8:00 م",
-      "title": "The Hand of God: Maradona's Perfect Cheat",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/lT0PRdiAuG0"
-    },
-    {
-      "time": "8:00 م",
-      "title": "الأرز مش بينشّف الموبايل… وده اللي بيقتله فعلًا",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/oB_vomb4wek"
-    },
-    {
-      "time": "7:00 م",
-      "title": "تونجوسكا: ٨٠ مليون شجرة اتقلعت في ليلة… ومحدش عرف إيه السبب",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/EGD5F-AaRLw"
-    },
-    {
-      "time": "5:00 م",
-      "title": "البرازيل اللي اتكسرت في نص ساعة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/j3kuKztONhY"
-    },
-    {
-      "time": "8:00 م",
-      "title": "A 3.7-Billion-Year-Old Piece of Africa Is Starting to Split",
-      "channel": "Odd Minute",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/2oohtDVosAs"
-    },
-    {
-      "time": "7:00 م",
-      "title": "الراجل اللي بنى قصر من الزجاجات المكسورة | حكايات غريبة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/3ytnEvAY63I"
-    }
-  ],
-  "top": [
-    {
-      "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
-      "channel": "شيفو",
-      "views": "2,569",
-      "value": 2569
-    },
-    {
-      "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
-      "channel": "شيفو",
-      "views": "2,274",
-      "value": 2274
-    },
-    {
-      "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
-      "channel": "شيفو",
-      "views": "1,992",
-      "value": 1992
-    },
-    {
-      "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
-      "channel": "شيفو",
-      "views": "1,941",
-      "value": 1941
-    },
-    {
-      "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
-      "channel": "شيفو",
-      "views": "1,768",
-      "value": 1768
-    },
-    {
-      "title": "الراجل اللي باع وقته… وندم",
-      "channel": "شيفو",
-      "views": "1,511",
-      "value": 1511
-    }
-  ],
-  "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
+ "updated": "آخر تحديث: الثلاثاء 29 ديسمبر، 12:45 ص",
+ "stats": [
+ {
+ "label": "متابعين",
+ "value": "184",
+ "note": "يوتيوب 167 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ },
+ {
+ "label": "مشاهدات",
+ "value": "69,948",
+ "note": "شيفو 37,849 + فكرة 29,943 + Odd Minute 2,156 (من غير SheFoÕ X: 26,264)"
+ },
+ {
+ "label": "فيديوهات",
+ "value": "127",
+ "note": "شيفو 54 · فكرة 41 · Odd Minute 32 (من غير SheFoÕ X: 28)"
+ },
+ {
+ "label": "لايكات",
+ "value": "لسه",
+ "note": "محتاجة حساب الاستوديو",
+ "empty": true
+ }
+ ],
+ "channels": [
+ {
+ "name": "SheFoÕ · شيفو",
+ "tag": "حكايات غريبة وكورة",
+ "platforms": [
+ {
+ "name": "يوتيوب",
+ "handle": "@She_foO",
+ "followers": "110",
+ "views": "37,849",
+ "videos": "54"
+ },
+ {
+ "name": "تيك توك",
+ "handle": "@she_foo_",
+ "followers": "16",
+ "likes": "119"
+ },
+ {
+ "name": "فيسبوك",
+ "pending": true
+ }
+ ]
+ },
+ {
+ "name": "فكرة في دقيقة",
+ "tag": "معلومة في دقيقة",
+ "platforms": [
+ {
+ "name": "يوتيوب",
+ "handle": "@minuteidea1",
+ "followers": "49",
+ "views": "29,943",
+ "videos": "41"
+ },
+ {
+ "name": "تيك توك",
+ "handle": "@minuteidea.1",
+ "followers": "1",
+ "likes": "8"
+ },
+ {
+ "name": "فيسبوك",
+ "pending": true
+ }
+ ]
+ },
+ {
+ "name": "Odd Minute",
+ "tag": "حكايات غريبة بالإنجليزي",
+ "platforms": [
+ {
+ "name": "يوتيوب",
+ "handle": "@OddMinuteChannel",
+ "followers": "8",
+ "views": "2,156",
+ "videos": "32"
+ }
+ ]
+ },
+ {
+ "name": "SheFoÕ X",
+ "tag": "قناة eFootball",
+ "platforms": [
+ {
+ "name": "يوتيوب",
+ "handle": "@SheFoÕ_X",
+ "followers": "3.9 ألف",
+ "views": "26,264",
+ "videos": "28"
+ }
+ ]
+ }
+ ],
+ "videosDate": "آخر فيديوهات نزلت — الاثنين 28 ديسمبر",
+ "videos": [
+ {
+ "time": "8:00 م",
+ "title": "Jesse Owens: Four Golds in Hitler's Stadium",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/sMAQn0bXH1E"
+ },
+ {
+ "time": "8:00 م",
+ "title": "الشاي باللبن بيقلل الحديد؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/SVHa_Cgf1fQ"
+ },
+ {
+ "time": "7:00 م",
+ "title": "الموجة اللي طلعت ٥٢٤ متر… وواحد بس شافها",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/m7eQ6TxtAZw"
+ },
+ {
+ "time": "5:00 م",
+ "title": "اليوم اللي سكت فيه ٢٠٠ ألف برازيلي",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/pUnzPYMMFBY"
+ },
+ {
+ "time": "8:00 م",
+ "title": "The Hand of God: Maradona's Perfect Cheat",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/lT0PRdiAuG0"
+ },
+ {
+ "time": "8:00 م",
+ "title": "الأرز مش بينشّف الموبايل… وده اللي بيقتله فعلًا",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/oB_vomb4wek"
+ },
+ {
+ "time": "7:00 م",
+ "title": "تونجوسكا: ٨٠ مليون شجرة اتقلعت في ليلة… ومحدش عرف إيه السبب",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/EGD5F-AaRLw"
+ },
+ {
+ "time": "5:00 م",
+ "title": "البرازيل اللي اتكسرت في نص ساعة",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/j3kuKztONhY"
+ },
+ {
+ "time": "8:00 م",
+ "title": "A 3.7-Billion-Year-Old Piece of Africa Is Starting to Split",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/2oohtDVosAs"
+ },
+ {
+ "time": "7:00 م",
+ "title": "الراجل اللي بنى قصر من الزجاجات المكسورة | حكايات غريبة",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/3ytnEvAY63I"
+ }
+ ],
+ "top": [
+ {
+ "title": "الراجل اللي كان بيقول بكرة... | حكاية كريم",
+ "channel": "شيفو",
+ "views": "2,569",
+ "value": 2569
+ },
+ {
+ "title": "الراجل اللي خد الكرة الذهبية وهو حارس",
+ "channel": "شيفو",
+ "views": "2,274",
+ "value": 2274
+ },
+ {
+ "title": "الراجل اللي حاولوا يقتلوه 5 مرات... وعاش",
+ "channel": "شيفو",
+ "views": "1,992",
+ "value": 1992
+ },
+ {
+ "title": "الراجل اللي سجل ١٣١ هدف وهو حارس",
+ "channel": "شيفو",
+ "views": "1,941",
+ "value": 1941
+ },
+ {
+ "title": "حكاية حقيقية عن بيرت تراوتمان، حارس مرمى",
+ "channel": "شيفو",
+ "views": "1,768",
+ "value": 1768
+ },
+ {
+ "title": "الراجل اللي باع وقته… وندم",
+ "channel": "شيفو",
+ "views": "1,511",
+ "value": 1511
+ }
+ ],
+ "note": "الأرقام مقروءة من صفحات القنوات نفسها على يوتيوب وتيك توك. اللي مش مقروء مكتوب عليه «لسه». بتتحدث تلقائي يومياً."
 }
