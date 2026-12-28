@@ -1,20 +1,20 @@
 {
-  "updated": "آخر تحديث: الاثنين 28 ديسمبر، 12:45 م",
+  "updated": "آخر تحديث: الاثنين 28 ديسمبر، 9:45 م",
   "stats": [
     {
       "label": "متابعين",
       "value": "182",
-      "note": "يوتيوب 164 · تيك توك 18 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+      "note": "يوتيوب 165 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
     },
     {
       "label": "مشاهدات",
-      "value": "69,640",
-      "note": "شيفو 37,770 + فكرة 29,733 + Odd Minute 2,137 (من غير SheFoÕ X: 26,260)"
+      "value": "69,948",
+      "note": "شيفو 37,849 + فكرة 29,943 + Odd Minute 2,156 (من غير SheFoÕ X: 26,264)"
     },
     {
       "label": "فيديوهات",
-      "value": "123",
-      "note": "شيفو 52 · فكرة 40 · Odd Minute 31 (من غير SheFoÕ X: 28)"
+      "value": "127",
+      "note": "شيفو 54 · فكرة 41 · Odd Minute 32 (من غير SheFoÕ X: 28)"
     },
     {
       "label": "لايكات",
@@ -31,14 +31,14 @@
         {
           "name": "يوتيوب",
           "handle": "@She_foO",
-          "followers": "109",
-          "views": "37,770",
-          "videos": "52"
+          "followers": "110",
+          "views": "37,849",
+          "videos": "54"
         },
         {
           "name": "تيك توك",
           "handle": "@she_foo_",
-          "followers": "17",
+          "followers": "16",
           "likes": "119"
         },
         {
@@ -55,8 +55,8 @@
           "name": "يوتيوب",
           "handle": "@minuteidea1",
           "followers": "47",
-          "views": "29,733",
-          "videos": "40"
+          "views": "29,943",
+          "videos": "41"
         },
         {
           "name": "تيك توك",
@@ -78,8 +78,8 @@
           "name": "يوتيوب",
           "handle": "@OddMinuteChannel",
           "followers": "8",
-          "views": "2,137",
-          "videos": "31"
+          "views": "2,156",
+          "videos": "32"
         }
       ]
     },
@@ -91,14 +91,42 @@
           "name": "يوتيوب",
           "handle": "@SheFoÕ_X",
           "followers": "3.9 ألف",
-          "views": "26,260",
+          "views": "26,264",
           "videos": "28"
         }
       ]
     }
   ],
-  "videosDate": "آخر فيديوهات نزلت — الأحد 27 ديسمبر",
+  "videosDate": "آخر فيديوهات نزلت — الاثنين 28 ديسمبر",
   "videos": [
+    {
+      "time": "8:00 م",
+      "title": "Jesse Owens: Four Golds in Hitler's Stadium",
+      "channel": "Odd Minute",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/sMAQn0bXH1E"
+    },
+    {
+      "time": "8:00 م",
+      "title": "الشاي باللبن بيقلل الحديد؟",
+      "channel": "فكرة في دقيقة",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/SVHa_Cgf1fQ"
+    },
+    {
+      "time": "7:00 م",
+      "title": "الموجة اللي طلعت ٥٢٤ متر… وواحد بس شافها",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/m7eQ6TxtAZw"
+    },
+    {
+      "time": "5:00 م",
+      "title": "اليوم اللي سكت فيه ٢٠٠ ألف برازيلي",
+      "channel": "SheFoÕ · شيفو",
+      "status": "منشور",
+      "url": "https://youtube.com/shorts/pUnzPYMMFBY"
+    },
     {
       "time": "8:00 م",
       "title": "The Hand of God: Maradona's Perfect Cheat",
@@ -140,34 +168,6 @@
       "channel": "SheFoÕ · شيفو",
       "status": "منشور",
       "url": "https://youtube.com/shorts/3ytnEvAY63I"
-    },
-    {
-      "time": "5:00 م",
-      "title": "إيد الله — مارادونا وهدف القرن في نفس الماتش | حكايات غريبة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/yf4Y4ceuYk8"
-    },
-    {
-      "time": "5:00 م",
-      "title": "المايكروويف بيسرّب إشعاع؟",
-      "channel": "فكرة في دقيقة",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/nIrQc_nFaUE"
-    },
-    {
-      "time": "6:00 م",
-      "title": "بابا نويل الأحمر — الحكاية بدأت كسلاح حرب | حكايات غريبة",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/4cwvvCRfqPc"
-    },
-    {
-      "time": "3:00 م",
-      "title": "إيد واحدة منعت غانا من نصف النهائي | حكايات غريبة #شيفو",
-      "channel": "SheFoÕ · شيفو",
-      "status": "منشور",
-      "url": "https://youtube.com/shorts/hV6RnWHSbCg"
     }
   ],
   "top": [
