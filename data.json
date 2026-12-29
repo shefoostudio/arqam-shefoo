@@ -1,20 +1,20 @@
 {
- "updated": "آخر تحديث: الثلاثاء 29 ديسمبر، 12:40 م",
+ "updated": "آخر تحديث: الثلاثاء 29 ديسمبر، 9:55 م",
  "stats": [
  {
  "label": "متابعين",
- "value": "184",
- "note": "يوتيوب 167 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ "value": "186",
+ "note": "يوتيوب 169 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
  },
  {
  "label": "مشاهدات",
- "value": "70,825",
- "note": "شيفو 38,371 + فكرة 30,213 + Odd Minute 2,241 (من غير SheFoÕ X: 26,277)"
+ "value": "71,235",
+ "note": "شيفو 38,467 + فكرة 30,497 + Odd Minute 2,271 (من غير SheFoÕ X: 26,279)"
  },
  {
  "label": "فيديوهات",
- "value": "127",
- "note": "شيفو 54 · فكرة 41 · Odd Minute 32 (من غير SheFoÕ X: 28)"
+ "value": "131",
+ "note": "شيفو 56 · فكرة 42 · Odd Minute 33 (من غير SheFoÕ X: 28)"
  },
  {
  "label": "لايكات",
@@ -31,9 +31,9 @@
  {
  "name": "يوتيوب",
  "handle": "@She_foO",
- "followers": "110",
- "views": "38,371",
- "videos": "54"
+ "followers": "111",
+ "views": "38,467",
+ "videos": "56"
  },
  {
  "name": "تيك توك",
@@ -54,9 +54,9 @@
  {
  "name": "يوتيوب",
  "handle": "@minuteidea1",
- "followers": "49",
- "views": "30,213",
- "videos": "41"
+ "followers": "50",
+ "views": "30,497",
+ "videos": "42"
  },
  {
  "name": "تيك توك",
@@ -78,8 +78,8 @@
  "name": "يوتيوب",
  "handle": "@OddMinuteChannel",
  "followers": "8",
- "views": "2,241",
- "videos": "32"
+ "views": "2,271",
+ "videos": "33"
  }
  ]
  },
@@ -91,14 +91,42 @@
  "name": "يوتيوب",
  "handle": "@SheFoÕ_X",
  "followers": "3.9 ألف",
- "views": "26,277",
+ "views": "26,279",
  "videos": "28"
  }
  ]
  }
  ],
- "videosDate": "آخر فيديوهات نزلت — الاثنين 28 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الثلاثاء 29 ديسمبر",
  "videos": [
+ {
+ "time": "8:00 م",
+ "title": "Ali vs Foreman: The Rope-a-Dope in Zaire",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/_Z-Z2BnEqMg"
+ },
+ {
+ "time": "8:00 م",
+ "title": "بتحفظ الموز في التلاجة؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/wlPbxNMc5Ro"
+ },
+ {
+ "time": "7:00 م",
+ "title": "الراجل اللي مشي على سلك بين برجين",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/XfChaWIZ7ao"
+ },
+ {
+ "time": "5:00 م",
+ "title": "كوريا الشمالية ١٩٦٦",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/xREFMM5RrCM"
+ },
  {
  "time": "8:00 م",
  "title": "Jesse Owens: Four Golds in Hitler's Stadium",
@@ -154,20 +182,6 @@
  "channel": "SheFoÕ · شيفو",
  "status": "منشور",
  "url": "https://youtube.com/shorts/j3kuKztONhY"
- },
- {
- "time": "8:00 م",
- "title": "A 3.7-Billion-Year-Old Piece of Africa Is Starting to Split",
- "channel": "Odd Minute",
- "status": "منشور",
- "url": "https://youtube.com/shorts/2oohtDVosAs"
- },
- {
- "time": "7:00 م",
- "title": "الراجل اللي بنى قصر من الزجاجات المكسورة | حكايات غريبة",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/3ytnEvAY63I"
  }
  ],
  "top": [
