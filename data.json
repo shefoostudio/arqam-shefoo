@@ -1,10 +1,10 @@
 {
- "updated": "آخر تحديث: الثلاثاء 29 ديسمبر، 9:55 م",
+ "updated": "آخر تحديث: الأربعاء 30 ديسمبر، 12:15 ص",
  "stats": [
  {
  "label": "متابعين",
- "value": "186",
- "note": "يوتيوب 169 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ "value": "187",
+ "note": "يوتيوب 170 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
  },
  {
  "label": "مشاهدات",
@@ -13,8 +13,8 @@
  },
  {
  "label": "فيديوهات",
- "value": "131",
- "note": "شيفو 56 · فكرة 42 · Odd Minute 33 (من غير SheFoÕ X: 28)"
+ "value": "132",
+ "note": "شيفو 56 · فكرة 42 · Odd Minute 34 (من غير SheFoÕ X: 28)"
  },
  {
  "label": "لايكات",
@@ -31,7 +31,7 @@
  {
  "name": "يوتيوب",
  "handle": "@She_foO",
- "followers": "111",
+ "followers": "110",
  "views": "38,467",
  "videos": "56"
  },
@@ -54,7 +54,7 @@
  {
  "name": "يوتيوب",
  "handle": "@minuteidea1",
- "followers": "50",
+ "followers": "51",
  "views": "30,497",
  "videos": "42"
  },
@@ -77,9 +77,9 @@
  {
  "name": "يوتيوب",
  "handle": "@OddMinuteChannel",
- "followers": "8",
+ "followers": "9",
  "views": "2,271",
- "videos": "33"
+ "videos": "34"
  }
  ]
  },
@@ -97,8 +97,15 @@
  ]
  }
  ],
- "videosDate": "آخر فيديوهات نزلت — الثلاثاء 29 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الأربعاء 30 ديسمبر",
  "videos": [
+ {
+ "time": "12:00 ص",
+ "title": "Nor'easter Slams the East Coast Before New Year",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/q7e6ER57Lls"
+ },
  {
  "time": "8:00 م",
  "title": "Ali vs Foreman: The Rope-a-Dope in Zaire",
@@ -175,13 +182,6 @@
  "channel": "SheFoÕ · شيفو",
  "status": "منشور",
  "url": "https://youtube.com/shorts/EGD5F-AaRLw"
- },
- {
- "time": "5:00 م",
- "title": "البرازيل اللي اتكسرت في نص ساعة",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/j3kuKztONhY"
  }
  ],
  "top": [
