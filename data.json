@@ -1,20 +1,20 @@
 {
- "updated": "آخر تحديث: الأربعاء 30 ديسمبر، 12:25 م",
+ "updated": "آخر تحديث: الخميس 31 ديسمبر، 12:35 ص",
  "stats": [
  {
  "label": "متابعين",
- "value": "189",
- "note": "يوتيوب 172 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ "value": "193",
+ "note": "يوتيوب 176 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
  },
  {
  "label": "مشاهدات",
- "value": "72,209",
- "note": "شيفو 38,791 + فكرة 30,971 + Odd Minute 2,447 (من غير SheFoÕ X: 26,296)"
+ "value": "72,510",
+ "note": "شيفو 38,869 + فكرة 31,131 + Odd Minute 2,510 (من غير SheFoÕ X: 26,300)"
  },
  {
  "label": "فيديوهات",
- "value": "132",
- "note": "شيفو 56 · فكرة 42 · Odd Minute 34 (من غير SheFoÕ X: 28)"
+ "value": "135",
+ "note": "شيفو 58 · فكرة 43 · Odd Minute 34 (من غير SheFoÕ X: 28)"
  },
  {
  "label": "لايكات",
@@ -31,9 +31,9 @@
  {
  "name": "يوتيوب",
  "handle": "@She_foO",
- "followers": "111",
- "views": "38,791",
- "videos": "56"
+ "followers": "113",
+ "views": "38,869",
+ "videos": "58"
  },
  {
  "name": "تيك توك",
@@ -54,9 +54,9 @@
  {
  "name": "يوتيوب",
  "handle": "@minuteidea1",
- "followers": "51",
- "views": "30,971",
- "videos": "42"
+ "followers": "52",
+ "views": "31,131",
+ "videos": "43"
  },
  {
  "name": "تيك توك",
@@ -77,8 +77,8 @@
  {
  "name": "يوتيوب",
  "handle": "@OddMinuteChannel",
- "followers": "10",
- "views": "2,447",
+ "followers": "11",
+ "views": "2,510",
  "videos": "34"
  }
  ]
@@ -91,14 +91,35 @@
  "name": "يوتيوب",
  "handle": "@SheFoÕ_X",
  "followers": "3.9 ألف",
- "views": "26,296",
+ "views": "26,300",
  "videos": "28"
  }
  ]
  }
  ],
- "videosDate": "آخر فيديوهات نزلت — الأربعاء 30 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الخميس 31 ديسمبر",
  "videos": [
+ {
+ "time": "5:00 م",
+ "title": "المجر اللي مبليتش ٤ سنين… خسرت النهائي",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/vgaPFy-e2Qg"
+ },
+ {
+ "time": "7:00 م",
+ "title": "ودنه… والحكاية اللي اتقالت غلط",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/viH_-BxhKrc"
+ },
+ {
+ "time": "8:00 م",
+ "title": "الفازلين بيعالج الحروق؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/SPOWutkPlSE"
+ },
  {
  "time": "12:00 ص",
  "title": "Nor'easter Slams the East Coast Before New Year",
@@ -161,27 +182,6 @@
  "channel": "SheFoÕ · شيفو",
  "status": "منشور",
  "url": "https://youtube.com/shorts/pUnzPYMMFBY"
- },
- {
- "time": "8:00 م",
- "title": "The Hand of God: Maradona's Perfect Cheat",
- "channel": "Odd Minute",
- "status": "منشور",
- "url": "https://youtube.com/shorts/lT0PRdiAuG0"
- },
- {
- "time": "8:00 م",
- "title": "الأرز مش بينشّف الموبايل… وده اللي بيقتله فعلًا",
- "channel": "فكرة في دقيقة",
- "status": "منشور",
- "url": "https://youtube.com/shorts/oB_vomb4wek"
- },
- {
- "time": "7:00 م",
- "title": "تونجوسكا: ٨٠ مليون شجرة اتقلعت في ليلة… ومحدش عرف إيه السبب",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/EGD5F-AaRLw"
  }
  ],
  "top": [
