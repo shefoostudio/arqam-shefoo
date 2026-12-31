@@ -1,20 +1,20 @@
 {
- "updated": "آخر تحديث: الخميس 31 ديسمبر، 12:15 م",
+ "updated": "آخر تحديث: الجمعة 1 يناير، 12:05 ص",
  "stats": [
  {
  "label": "متابعين",
- "value": "193",
- "note": "يوتيوب 176 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ "value": "194",
+ "note": "يوتيوب 177 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
  },
  {
  "label": "مشاهدات",
- "value": "73,508",
- "note": "شيفو 39,188 + فكرة 31,785 + Odd Minute 2,535 (من غير SheFoÕ X: 26,306)"
+ "value": "73,999",
+ "note": "شيفو 39,216 + فكرة 32,239 + Odd Minute 2,544 (من غير SheFoÕ X: 26,315)"
  },
  {
  "label": "فيديوهات",
- "value": "135",
- "note": "شيفو 58 · فكرة 43 · Odd Minute 34 (من غير SheFoÕ X: 28)"
+ "value": "141",
+ "note": "شيفو 61 · فكرة 45 · Odd Minute 35 (من غير SheFoÕ X: 28)"
  },
  {
  "label": "لايكات",
@@ -32,8 +32,8 @@
  "name": "يوتيوب",
  "handle": "@She_foO",
  "followers": "113",
- "views": "39,188",
- "videos": "58"
+ "views": "39,216",
+ "videos": "61"
  },
  {
  "name": "تيك توك",
@@ -54,9 +54,9 @@
  {
  "name": "يوتيوب",
  "handle": "@minuteidea1",
- "followers": "52",
- "views": "31,785",
- "videos": "43"
+ "followers": "53",
+ "views": "32,239",
+ "videos": "45"
  },
  {
  "name": "تيك توك",
@@ -78,8 +78,8 @@
  "name": "يوتيوب",
  "handle": "@OddMinuteChannel",
  "followers": "11",
- "views": "2,535",
- "videos": "34"
+ "views": "2,544",
+ "videos": "35"
  }
  ]
  },
@@ -91,14 +91,56 @@
  "name": "يوتيوب",
  "handle": "@SheFoÕ_X",
  "followers": "3.9 ألف",
- "views": "26,306",
+ "views": "26,315",
  "videos": "28"
  }
  ]
  }
  ],
- "videosDate": "آخر فيديوهات نزلت — الخميس 31 ديسمبر",
+ "videosDate": "آخر فيديوهات نزلت — الجمعة 1 يناير",
  "videos": [
+ {
+ "time": "11:55 م",
+ "title": "برج دبي ٢٠١٥: النار اللي ولعت في نص احتفال رأس السنة",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/4zK2pHOoDPk"
+ },
+ {
+ "time": "11:55 م",
+ "title": "ليه الكريسماس عندنا ٧ يناير ومش ٢٥ ديسمبر؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/iw-ZEHH46Tk"
+ },
+ {
+ "time": "8:00 م",
+ "title": "The SPF in Your Makeup Is Not Enough",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/GnUMrYnIOeM"
+ },
+ {
+ "time": "8:00 م",
+ "title": "بتحفظ العيش في التلاجة؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/rHeExmXpGyM"
+ },
+ {
+ "time": "7:00 م",
+ "title": "الجزيرة اللي كانت على الخرايط ومكانتش موجودة",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/YIauMrs3s18"
+ },
+ {
+ "time": "5:00 م",
+ "title": "حرب قامت بسبب ماتش كرة",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/exjtTk2z924"
+ },
  {
  "time": "5:00 م",
  "title": "المجر اللي مبليتش ٤ سنين… خسرت النهائي",
@@ -140,48 +182,6 @@
  "channel": "فكرة في دقيقة",
  "status": "منشور",
  "url": "https://youtube.com/shorts/wlPbxNMc5Ro"
- },
- {
- "time": "7:00 م",
- "title": "الراجل اللي مشي على سلك بين برجين",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/XfChaWIZ7ao"
- },
- {
- "time": "5:00 م",
- "title": "كوريا الشمالية ١٩٦٦",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/xREFMM5RrCM"
- },
- {
- "time": "8:00 م",
- "title": "Jesse Owens: Four Golds in Hitler's Stadium",
- "channel": "Odd Minute",
- "status": "منشور",
- "url": "https://youtube.com/shorts/sMAQn0bXH1E"
- },
- {
- "time": "8:00 م",
- "title": "الشاي باللبن بيقلل الحديد؟",
- "channel": "فكرة في دقيقة",
- "status": "منشور",
- "url": "https://youtube.com/shorts/SVHa_Cgf1fQ"
- },
- {
- "time": "7:00 م",
- "title": "الموجة اللي طلعت ٥٢٤ متر… وواحد بس شافها",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/m7eQ6TxtAZw"
- },
- {
- "time": "5:00 م",
- "title": "اليوم اللي سكت فيه ٢٠٠ ألف برازيلي",
- "channel": "SheFoÕ · شيفو",
- "status": "منشور",
- "url": "https://youtube.com/shorts/pUnzPYMMFBY"
  }
  ],
  "top": [
