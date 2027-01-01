@@ -1,20 +1,20 @@
 {
- "updated": "آخر تحديث: الجمعة 1 يناير، 12:20 م",
+ "updated": "آخر تحديث: السبت 2 يناير، 12:10 ص",
  "stats": [
  {
  "label": "متابعين",
- "value": "196",
- "note": "يوتيوب 179 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
+ "value": "199",
+ "note": "يوتيوب 182 · تيك توك 17 · فيسبوك لسه (من غير SheFoÕ X: 3.9 ألف)"
  },
  {
  "label": "مشاهدات",
- "value": "74,963",
- "note": "شيفو 39,443 + فكرة 32,970 + Odd Minute 2,550 (من غير SheFoÕ X: 26,336)"
+ "value": "75,973",
+ "note": "شيفو 39,599 + فكرة 33,824 + Odd Minute 2,550 (من غير SheFoÕ X: 26,344)"
  },
  {
  "label": "فيديوهات",
- "value": "141",
- "note": "شيفو 61 · فكرة 45 · Odd Minute 35 (من غير SheFoÕ X: 28)"
+ "value": "145",
+ "note": "شيفو 63 · فكرة 46 · Odd Minute 36 (من غير SheFoÕ X: 28)"
  },
  {
  "label": "لايكات",
@@ -31,9 +31,9 @@
  {
  "name": "يوتيوب",
  "handle": "@She_foO",
- "followers": "113",
- "views": "39,443",
- "videos": "61"
+ "followers": "115",
+ "views": "39,599",
+ "videos": "63"
  },
  {
  "name": "تيك توك",
@@ -54,9 +54,9 @@
  {
  "name": "يوتيوب",
  "handle": "@minuteidea1",
- "followers": "55",
- "views": "32,970",
- "videos": "45"
+ "followers": "56",
+ "views": "33,824",
+ "videos": "46"
  },
  {
  "name": "تيك توك",
@@ -79,7 +79,7 @@
  "handle": "@OddMinuteChannel",
  "followers": "11",
  "views": "2,550",
- "videos": "35"
+ "videos": "36"
  }
  ]
  },
@@ -91,14 +91,42 @@
  "name": "يوتيوب",
  "handle": "@SheFoÕ_X",
  "followers": "3.9 ألف",
- "views": "26,336",
+ "views": "26,344",
  "videos": "28"
  }
  ]
  }
  ],
- "videosDate": "آخر فيديوهات نزلت — الجمعة 1 يناير",
+ "videosDate": "آخر فيديوهات نزلت — السبت 2 يناير",
  "videos": [
+ {
+ "time": "5:00 م",
+ "title": "بيليه: الماتش اللي وقف حرب",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/ILb-ZZAg3LU"
+ },
+ {
+ "time": "7:00 م",
+ "title": "تشيرنوبيل: التلاتة اللي منعوا انفجار تاني",
+ "channel": "SheFoÕ · شيفو",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/Pj3-8WjrfRE"
+ },
+ {
+ "time": "8:00 م",
+ "title": "كوكاكولا: ليه غيّروا الطعم سنة ١٩٨٥؟",
+ "channel": "فكرة في دقيقة",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/ppqJaLVBHGI"
+ },
+ {
+ "time": "8:00 م",
+ "title": "One Hand Stopped Ghana | Uruguay 2010",
+ "channel": "Odd Minute",
+ "status": "منشور",
+ "url": "https://youtube.com/shorts/LR2Z7hxQXxI"
+ },
  {
  "time": "11:55 م",
  "title": "برج دبي ٢٠١٥: النار اللي ولعت في نص احتفال رأس السنة",
@@ -154,34 +182,6 @@
  "channel": "SheFoÕ · شيفو",
  "status": "منشور",
  "url": "https://youtube.com/shorts/viH_-BxhKrc"
- },
- {
- "time": "8:00 م",
- "title": "الفازلين بيعالج الحروق؟",
- "channel": "فكرة في دقيقة",
- "status": "منشور",
- "url": "https://youtube.com/shorts/SPOWutkPlSE"
- },
- {
- "time": "12:00 ص",
- "title": "Nor'easter Slams the East Coast Before New Year",
- "channel": "Odd Minute",
- "status": "منشور",
- "url": "https://youtube.com/shorts/q7e6ER57Lls"
- },
- {
- "time": "8:00 م",
- "title": "Ali vs Foreman: The Rope-a-Dope in Zaire",
- "channel": "Odd Minute",
- "status": "منشور",
- "url": "https://youtube.com/shorts/_Z-Z2BnEqMg"
- },
- {
- "time": "8:00 م",
- "title": "بتحفظ الموز في التلاجة؟",
- "channel": "فكرة في دقيقة",
- "status": "منشور",
- "url": "https://youtube.com/shorts/wlPbxNMc5Ro"
  }
  ],
  "top": [
